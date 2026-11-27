@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "entries": [
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "category": "Identity",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://bitwarden.com/",
+      "upstream_repository": "https://github.com/bitwarden/clients",
+      "deployment_method": "winget",
+      "winget_id": "Bitwarden.Bitwarden",
+      "verification": "candidate; target preflight required",
+      "notes": "Select one primary password manager. Backup recovery material offline."
+    },
+    {
+      "id": "1password",
+      "name": "1Password",
+      "category": "Identity",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://1password.com/",
+      "upstream_repository": null,
+      "deployment_method": "winget",
+      "winget_id": "AgileBits.1Password",
+      "verification": "candidate; target preflight required",
+      "notes": "Alternative to Bitwarden; subscription and account setup separate."
+    },
+    {
+      "id": "yubikey",
+      "name": "YubiKey",
+      "category": "Identity",
+      "origin": "reel",
+      "kind": "hardware",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://www.yubico.com/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Register two FIDO2 keys; verify recovery before removing existing factors."
+    },
+    {
+      "id": "tails",
+      "name": "Tails",
+      "category": "Operating systems",
+      "origin": "reel",
+      "kind": "operating system",
+      "platforms": [
+        "Bootable USB"
+      ],
+      "official_url": "https://tails.net/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Verify download; separate boot media, not a package for an existing OS."
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "category": "Operating systems",
+      "origin": "reel",
+      "kind": "operating system",
+      "platforms": [
+        "Bare metal",
+        "VM"
+      ],
+      "official_url": "https://fedoraproject.org/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Verify installation media; use supported release; OS install is destructive if misdirected."
+    },
+    {
+      "id": "proton-vpn",
+      "name": "Proton VPN",
+      "category": "VPN and DNS privacy",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://protonvpn.com/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Alternative commercial VPN; account and routing policies require review."
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "category": "VPN and DNS privacy",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://www.wireguard.com/",
+      "upstream_repository": null,
+      "deployment_method": "winget",
+      "winget_id": "WireGuard.WireGuard",
+      "verification": "candidate; target preflight required",
+      "notes": "Installing client does not configure tunnels; keep private keys out of Git."
+    },
+    {
+      "id": "dnscrypt",
+      "name": "DNSCrypt",
+      "category": "VPN and DNS privacy",
+      "origin": "reel",
+      "kind": "protocol and implementation",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "official_url": "https://dnscrypt.info/",
+      "upstream_repository": "https://github.com/DNSCrypt/dnscrypt-proxy",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Review resolver and local DNS design; no automatic DNS changes."
+    },
+    {
+      "id": "doh",
+      "name": "DNS over HTTPS",
+      "category": "VPN and DNS privacy",
+      "origin": "reel",
+      "kind": "protocol",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://www.rfc-editor.org/rfc/rfc8484",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Encrypted DNS, not all traffic. Browser DoH can bypass local filters."
+    },
+    {
+      "id": "nextdns",
+      "name": "NextDNS",
+      "category": "DNS filtering",
+      "origin": "reel",
+      "kind": "service",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://nextdns.io/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Review upstream trust, logging and policy. Do not configure production DNS blindly."
+    },
+    {
+      "id": "quad9",
+      "name": "Quad9",
+      "category": "DNS filtering",
+      "origin": "reel",
+      "kind": "service",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://quad9.net/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Threat-blocking resolver; review resolver addresses and policy."
+    },
+    {
+      "id": "pihole",
+      "name": "Pi-hole",
+      "category": "DNS filtering",
+      "origin": "reel",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Docker"
+      ],
+      "official_url": "https://pi-hole.net/",
+      "upstream_repository": "https://github.com/pi-hole/pi-hole",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "DNS sinkhole; deploy on isolated test host first; not media hosting."
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "category": "Browsing",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://brave.com/",
+      "upstream_repository": "https://github.com/brave/brave-browser",
+      "deployment_method": "winget",
+      "winget_id": "Brave.Brave",
+      "verification": "candidate; target preflight required",
+      "notes": "Review browser privacy and update settings."
+    },
+    {
+      "id": "tor-browser",
+      "name": "Tor Browser",
+      "category": "Browsing",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "official_url": "https://www.torproject.org/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Use official signed distribution; anonymity depends on behavior and threat model."
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "category": "Messaging and email",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://signal.org/",
+      "upstream_repository": "https://github.com/signalapp/Signal-Desktop",
+      "deployment_method": "winget",
+      "winget_id": "Signal.Signal",
+      "verification": "candidate; target preflight required",
+      "notes": "Desktop must link to mobile account; E2EE by default."
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "Messaging and email",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://telegram.org/",
+      "upstream_repository": "https://github.com/telegramdesktop/tdesktop",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Normal chats and groups are not end-to-end encrypted; Secret Chats are device-specific."
+    },
+    {
+      "id": "proton-mail",
+      "name": "Proton Mail",
+      "category": "Messaging and email",
+      "origin": "reel",
+      "kind": "service",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://proton.me/mail",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "External email is not automatically E2EE; plan recovery."
+    },
+    {
+      "id": "veracrypt",
+      "name": "VeraCrypt",
+      "category": "Encryption",
+      "origin": "reel",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "official_url": "https://veracrypt.fr/",
+      "upstream_repository": "https://github.com/veracrypt/VeraCrypt",
+      "deployment_method": "winget",
+      "winget_id": "IDRIX.VeraCrypt",
+      "verification": "candidate; target preflight required",
+      "notes": "Installation only; do not encrypt disks or create containers automatically."
+    },
+    {
+      "id": "hibp",
+      "name": "Have I Been Pwned",
+      "category": "Privacy and exposure",
+      "origin": "reel",
+      "kind": "service",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://haveibeenpwned.com/",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Check breach exposure; do not commit personal addresses or results."
+    },
+    {
+      "id": "broker-optout",
+      "name": "Manual data broker opt-outs",
+      "category": "Privacy and exposure",
+      "origin": "reel",
+      "kind": "practice",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information",
+      "upstream_repository": null,
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Use individual verified broker opt-outs; minimize data disclosure."
+    },
+    {
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "category": "Identity",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Docker"
+      ],
+      "official_url": "https://github.com/dani-garcia/vaultwarden",
+      "upstream_repository": "https://github.com/dani-garcia/vaultwarden",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Unofficial Bitwarden-compatible server; TLS, backups and recovery required."
+    },
+    {
+      "id": "adguard-home",
+      "name": "AdGuard Home",
+      "category": "DNS filtering",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Docker"
+      ],
+      "official_url": "https://adguard.com/en/adguard-home/overview.html",
+      "upstream_repository": "https://github.com/AdguardTeam/AdGuardHome",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Alternative to Pi-hole; verify DNS failover before cutover."
+    },
+    {
+      "id": "unbound",
+      "name": "Unbound",
+      "category": "DNS filtering",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "BSD"
+      ],
+      "official_url": "https://nlnetlabs.nl/projects/unbound/about/",
+      "upstream_repository": "https://github.com/NLnetLabs/unbound",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Validating resolver; configure and test on isolated network."
+    },
+    {
+      "id": "wazuh",
+      "name": "Wazuh",
+      "category": "Monitoring",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Windows agents",
+        "macOS agents"
+      ],
+      "official_url": "https://wazuh.com/",
+      "upstream_repository": "https://github.com/wazuh/wazuh",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Manager/indexer/dashboard and agent roles require separate design."
+    },
+    {
+      "id": "crowdsec",
+      "name": "CrowdSec",
+      "category": "Monitoring",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Windows"
+      ],
+      "official_url": "https://crowdsec.net/",
+      "upstream_repository": "https://github.com/crowdsecurity/crowdsec",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Begin in detection-only mode; enforcement may block legitimate access."
+    },
+    {
+      "id": "suricata",
+      "name": "Suricata",
+      "category": "Monitoring",
+      "origin": "supplement",
+      "kind": "application",
+      "platforms": [
+        "Linux",
+        "BSD",
+        "Windows"
+      ],
+      "official_url": "https://suricata.io/",
+      "upstream_repository": "https://github.com/OISF/suricata",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Passive IDS first; IPS requires explicit review."
+    },
+    {
+      "id": "zeek",
+      "name": "Zeek",
+      "category": "Monitoring",
+      "origin": "supplement",
+      "kind": "application",
+      "platforms": [
+        "Linux",
+        "BSD",
+        "macOS"
+      ],
+      "official_url": "https://zeek.org/",
+      "upstream_repository": "https://github.com/zeek/zeek",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Passive network telemetry; restrict access to sensitive logs."
+    },
+    {
+      "id": "greenbone",
+      "name": "Greenbone / OpenVAS",
+      "category": "Vulnerability management",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Docker"
+      ],
+      "official_url": "https://www.greenbone.net/",
+      "upstream_repository": "https://github.com/greenbone",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Scan only authorized assets; schedule scans to avoid disruptions."
+    },
+    {
+      "id": "lynis",
+      "name": "Lynis",
+      "category": "Vulnerability management",
+      "origin": "supplement",
+      "kind": "application",
+      "platforms": [
+        "Linux",
+        "Unix",
+        "macOS"
+      ],
+      "official_url": "https://cisofy.com/lynis/",
+      "upstream_repository": "https://github.com/CISOfy/lynis",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Audit tool; review findings before changing configuration."
+    },
+    {
+      "id": "cryptomator",
+      "name": "Cryptomator",
+      "category": "Encryption",
+      "origin": "supplement",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Mobile"
+      ],
+      "official_url": "https://cryptomator.org/",
+      "upstream_repository": "https://github.com/cryptomator/cryptomator",
+      "deployment_method": "winget",
+      "winget_id": "Cryptomator.Cryptomator",
+      "verification": "candidate; target preflight required",
+      "notes": "Client-side cloud vault; preserve recovery key and validate restores."
+    },
+    {
+      "id": "authentik",
+      "name": "authentik",
+      "category": "Identity",
+      "origin": "supplement",
+      "kind": "self-hosted service",
+      "platforms": [
+        "Linux",
+        "Docker",
+        "Kubernetes"
+      ],
+      "official_url": "https://goauthentik.io/",
+      "upstream_repository": "https://github.com/goauthentik/authentik",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Identity-provider rollout requires break-glass access and rollback."
+    },
+    {
+      "id": "portmaster",
+      "name": "Portmaster",
+      "category": "Monitoring",
+      "origin": "supplement",
+      "kind": "application",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "official_url": "https://safing.io/",
+      "upstream_repository": "https://github.com/safing/portmaster",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Endpoint firewall/DNS interaction; test before deploying."
+    },
+    {
+      "id": "simplelogin",
+      "name": "SimpleLogin",
+      "category": "Privacy and exposure",
+      "origin": "supplement",
+      "kind": "service",
+      "platforms": [
+        "Cross-platform"
+      ],
+      "official_url": "https://simplelogin.io/",
+      "upstream_repository": "https://github.com/simple-login/app",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Email aliases; keep account recovery independent of a single alias provider."
+    },
+    {
+      "id": "trivy",
+      "name": "Trivy",
+      "category": "Vulnerability management",
+      "origin": "supplement",
+      "kind": "application",
+      "platforms": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "official_url": "https://trivy.dev/",
+      "upstream_repository": "https://github.com/aquasecurity/trivy",
+      "deployment_method": "manual",
+      "winget_id": null,
+      "verification": "reference; review vendor instructions",
+      "notes": "Scan containers and dependencies; findings require triage."
+    }
+  ]
+}

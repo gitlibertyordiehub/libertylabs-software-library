@@ -1,0 +1,19 @@
+# Local sensitive material; inspect all staged changes regardless
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*.ovpn
+*.wgconf
+*.zip
+*.iso
+*.log
+secrets/
+private/
+local/
+backups/
+inventory-local/
