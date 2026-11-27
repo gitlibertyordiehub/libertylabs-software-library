@@ -1,0 +1,8 @@
+# LibertyLabs deterministic repository line endings
+.gitattributes text eol=lf
+modules/cybersecurity/*.md text eol=lf
+modules/cybersecurity/*.ps1 text eol=lf
+modules/cybersecurity/*.json text eol=lf
+modules/cybersecurity/*.csv text eol=lf
+modules/cybersecurity/*.html text eol=lf
+modules/cybersecurity/*.txt text eol=lf
