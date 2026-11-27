@@ -15,9 +15,9 @@ $ids = @($profiles.profiles.PSObject.Properties[$Profile].Value)
 foreach ($id in $Exclude) { if ($id -notin $ids) { throw "Unknown exclusion for profile: $id" } }
 $selected = @($ids | Where-Object { $_ -notin $Exclude } | ForEach-Object {
     $key = $_
-    $matches = @($catalog.entries | Where-Object { $_.id -eq $key })
-    if ($matches.Count -ne 1 -or $matches[0].deployment_method -ne 'winget' -or $matches[0].winget_id -notmatch '^[A-Za-z0-9][A-Za-z0-9.-]+$') { throw "Invalid catalog record: $key" }
-    $matches[0]
+    $catalogRecords = @($catalog.entries | Where-Object { $_.id -eq $key })
+    if ($catalogRecords.Count -ne 1 -or $catalogRecords[0].deployment_method -ne 'winget' -or $catalogRecords[0].winget_id -notmatch '^[A-Za-z0-9][A-Za-z0-9.-]+$') { throw "Invalid catalog record: $key" }
+    $catalogRecords[0]
 })
 if ($selected.Count -eq 0) { Write-Host 'No packages selected.'; return }
 $selected | Select-Object id,name,winget_id,official_url | Format-Table -AutoSize
