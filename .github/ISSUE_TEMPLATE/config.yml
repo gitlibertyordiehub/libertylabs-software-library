@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security reporting (once enabled)
+    url: https://github.com/gitlibertyordiehub/libertylabs-software-library/security/advisories/new
+    about: Report vulnerabilities privately; do not post sensitive details publicly.

@@ -1,32 +1,44 @@
 # LibertyLabs Software Library
 
-A curated software catalog and repeatable deployment reference for workstations, servers, virtual machines and OS recovery.
+Discover software. Build repeatable systems. Recover with confidence.
+
+A free-to-browse, curated reference for cybersecurity, privacy, self-hosting and repeatable software deployment. Start with the catalog; no software installation or Git experience is required.
+
+## Start here
+
+| I want to… | Where to go |
+|---|---|
+| Explore software in my browser | [Searchable website](https://gitlibertyordiehub.github.io/libertylabs-software-library/) (once Pages is enabled) |
+| Browse the catalog on GitHub | [Cybersecurity and privacy catalog](modules/cybersecurity/CATALOG.md) |
+| Download a verified baseline | [Releases](https://github.com/gitlibertyordiehub/libertylabs-software-library/releases) |
+| Suggest software or report a broken link | [New issue](https://github.com/gitlibertyordiehub/libertylabs-software-library/issues/new/choose) |
+| Ask a general question | [Discussions](https://github.com/gitlibertyordiehub/libertylabs-software-library/discussions) (once enabled) |
+| Contribute a change | [Contribution guide](CONTRIBUTING.md) |
 
 ## Available modules
 
-| Module | Contents | Status |
+| Module | Coverage | Status |
 |---|---|---|
-| [Cybersecurity and privacy](modules/cybersecurity/README.md) | 34 resources, three Windows pilot profiles | Catalog ready; installation testing pending |
+| [Cybersecurity and privacy](modules/cybersecurity/README.md) | 34 resources; three Windows pilot profiles | Catalog and deployment preview verified; actual installations pending |
 
-- [Browse the cybersecurity catalog](modules/cybersecurity/CATALOG.md)
-- [Download or open the offline searchable catalog](modules/cybersecurity/index.html) (open locally after cloning)
-- [Machine-readable catalog](modules/cybersecurity/catalog.json)
-- [Recovery runbook](modules/cybersecurity/RECOVERY.md)
+[JSON catalog](modules/cybersecurity/catalog.json) · [CSV catalog](modules/cybersecurity/catalog.csv) · [Offline HTML](modules/cybersecurity/index.html) · [Recovery runbook](modules/cybersecurity/RECOVERY.md)
 
-## Quick start (Windows)
+## Windows quick start
 
-From a reviewed local clone, inspect the script before running it in PowerShell:
+From a reviewed local clone, inspect the script before running it in a non-elevated PowerShell session:
 
 ```powershell
 .\modules\cybersecurity\Install-CyberProfile.ps1 -Profile windows-core -Mode Preview
 ```
 
-Preview does not install software. Validate queries WinGet; Install requires explicit approval. Package IDs and installs require target testing. No production network changes are automated.
+Preview does not install software. Validate queries WinGet. Install requires explicit approval and remains a pilot: test in a disposable VM first. Package IDs and upstream metadata require independent verification. Do not weaken system-wide execution policy to run scripts.
 
-## Roadmap
+## Trust and safety
 
-Import and reconcile the earlier master catalog; add Windows and Linux role profiles; verify upstream sources and package versions; test in disposable VMs; add configuration recovery and acceptance tests.
+Catalog inclusion is not a security certification. Obtain software from its official source and verify publisher, signature and checksum where available. Never submit credentials, private network details, machine inventories or unsanitized logs. See [SECURITY.md](SECURITY.md).
 
-## Security
+## Community
 
-This repository is intended for nonsecret references and reusable automation only. Keep machine-specific inventories, credentials, recovery codes, VPN configuration and sensitive backups outside Git. See [SECURITY.md](SECURITY.md).
+[Contributing](CONTRIBUTING.md) · [Community conduct](CODE_OF_CONDUCT.md) · [Acknowledgments](ACKNOWLEDGMENTS.md) · [Changelog](CHANGELOG.md)
+
+Roadmap: software inventory, catalog reconciliation, Windows/Linux provisioning, self-hosted services and recovery automation. No affiliation with listed vendors is implied. Third-party software retains its own license.
