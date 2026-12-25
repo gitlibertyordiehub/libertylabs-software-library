@@ -1,0 +1,51 @@
+name: Unified Library CI
+
+on:
+  push:
+    branches:
+      - main
+      - development/v1.1.0-unified-catalog
+  pull_request:
+    branches:
+      - main
+      - development/v1.1.0-unified-catalog
+
+permissions:
+  contents: read
+
+concurrency:
+  group: unified-library-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-and-build:
+    name: Validate / ${{ matrix.os }} / Python 3.13
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUTF8: "1"
+    steps:
+      - name: Preserve repository line endings on hosted runner
+        run: git config --global core.autocrlf false
+
+      - name: Check out reviewed source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Select Python 3.13
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Validate, test, and reproduce candidate build
+        run: python -B scripts/check_library_ci.py
+
+      - name: Assert source checkout was not modified
+        run: python -B -c "import subprocess; s=subprocess.check_output(['git','status','--porcelain=v1','--untracked-files=all']); print('Source checkout unchanged' if not s else s.decode('utf-8','replace')); raise SystemExit(bool(s))"
