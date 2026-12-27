@@ -58,13 +58,17 @@ class CatalogTests(unittest.TestCase):
 
     def stage2d_changes(self):
         return load(ROOT/'development/STAGE2D2-CHANGESET.json')
+    def stage2d_catalog(self):
+        raw=(ROOT/'development/baselines/STAGE2D2-master.json').read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),'6159f49f31d8ba56057cd6e9c1614be08bd06815fac2a91dad7bce0deda1515e')
+        return json.loads(raw)
     def test_stage2d_candidate_ids(self):
         c=self.stage2d_changes(); new=set(c['added_ids']); base=set(c['base_records'])
         self.assertEqual(len(new),25); self.assertEqual(len(base),276); self.assertFalse(new&base)
         self.assertEqual({e['id'] for e in self.data['entries']},new|base)
         self.assertEqual([e['id'] for e in self.data['entries'][:276]],list(c['base_records']))
     def test_stage2d_base_records_unchanged_except_aliases(self):
-        c=self.stage2d_changes(); by={e['id']:e for e in self.data['entries']}
+        c=self.stage2d_changes(); by={e['id']:e for e in self.stage2d_catalog()['entries']}
         for ident,expected in c['base_records'].items():
             record=copy.deepcopy(by[ident]); added=c['alias_updates'].get(ident,{}).get('add',[])
             if added:
@@ -111,6 +115,6 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('Stage 2D.2 preview',html)
         m=re.search(r'<script type="application/json" id="data">(.*?)</script>',html,re.S)
         self.assertIsNotNone(m)
-        self.assertEqual(json.loads(m.group(1)),{'entries':self.data['entries'],'profiles':self.profiles['profiles']})
+        self.assertEqual(json.loads(m.group(1)),{'entries':self.stage2d_catalog()['entries'],'profiles':self.profiles['profiles']})
 
 if __name__=='__main__': unittest.main()

@@ -84,6 +84,7 @@ class CatalogReviewTests(unittest.TestCase):
 
     def test_known_metadata_cannot_be_changed(self):
         p = self.proposal(self.known["id"], "privacy.license", self.known["privacy"]["license"], "proprietary")
+        p["reviewed_on"] = max(p["reviewed_on"], self.known["privacy"]["reviewed_on"])
         with self.assertRaisesRegex(ValueError, "unknown"):
             self.apply(p)
 
