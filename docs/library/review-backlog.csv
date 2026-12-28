@@ -1,0 +1,302 @@
+id,name,official_url_status,package_mapping_status,unknown_privacy_fields_json,unknown_privacy_field_count
+1password,1Password,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+3dprinteros,3DPrinterOS,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+7-zip,7-Zip,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ac-infinity-integration,AC Infinity integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+actual-ai,Actual AI,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+actual-budget,Actual Budget,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+adb,ADB,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+adguard-home,AdGuard Home,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+android-sdk-platform-tools,Android SDK Platform Tools,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+android-studio,Android Studio,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ansible,Ansible,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+anythingllm-desktop,AnythingLLM Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+anythingllm-server,AnythingLLM Server,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+apache-guacamole,Apache Guacamole,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+apexcharts-card,ApexCharts Card,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+apparmor,AppArmor,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+apt-listchanges,apt-listchanges,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+apt-transport-https,apt-transport-https,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+arduino-ide,Arduino IDE,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+astroprint,AstroPrint,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+audacity,Audacity,present,candidate-mapping,"[""self_hosting"",""maintenance""]",2
+authentik,authentik,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+autodesk-meshmixer,Autodesk Meshmixer,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+balenaetcher,balenaEtcher,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+bambu-studio,Bambu Studio,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+bat,bat,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+bitwarden,Bitwarden,present,candidate-mapping,"[""telemetry"",""maintenance""]",2
+blue-iris,Blue Iris,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+brave,Brave,present,candidate-mapping,"[""internet"",""offline"",""self_hosting"",""maintenance""]",4
+broker-optout,Manual data broker opt-outs,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+browser-mod,Browser Mod,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+btop,btop,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+ca-certificates,ca-certificates,present,candidate-mapping,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+cloudflare-tunnel,Cloudflare Tunnel,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+cockpit,Cockpit,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+coinbase,Coinbase,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+containerd,containerd,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+crowdsec,CrowdSec,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+cryptomator,Cryptomator,present,candidate-mapping,"[""self_hosting"",""maintenance""]",2
+crystaldiskmark,CrystalDiskMark,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+curl,curl,present,candidate-mapping,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+czkawka-gui,Czkawka GUI,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+dahua-integration,Dahua integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+daily-integration,Daily integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+debian-gnu-linux-13,Debian GNU/Linux 13,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+dnscrypt,DNSCrypt,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+dnsutils,dnsutils,present,candidate-mapping,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+docker-compose,Docker Compose,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+docker-desktop,Docker Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+docker-engine,Docker Engine,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+docuseal,DocuSeal,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+doh,DNS over HTTPS,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+dopamine-3,Dopamine 3,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+dual-monitor-tools,Dual Monitor Tools,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+elasticsearch,Elasticsearch,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+element-desktop,Element Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+emporia-vue-integration,Emporia Vue integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+equalizer-apo,Equalizer APO,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+esphome,ESPHome,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+eufy-security-integration,Eufy Security integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+everything-search,Everything Search,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+exiftool,ExifTool,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+fail2ban,Fail2ban,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+fastboot,Fastboot,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+fastfetch,Fastfetch,present,candidate-mapping,"[""telemetry"",""self_hosting""]",2
+fd-find,fd-find,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+fedora,Fedora,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ffmpeg,FFmpeg,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+file-browser,File Browser,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+filezilla,FileZilla,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+flameshot,Flameshot,present,candidate-mapping,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+flashprint,FlashPrint,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+fluidd,Fluidd,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+frigate,Frigate,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+gimp,GIMP,present,candidate-mapping,"[""account"",""internet"",""offline"",""self_hosting"",""maintenance""]",5
+git,Git,present,candidate-mapping,"[""telemetry"",""maintenance""]",2
+glances,Glances,present,candidate-mapping,"[""telemetry""]",1
+gnome-remote-desktop,GNOME Remote Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+gnu-screen,GNU Screen,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+gnupg,GnuPG,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+google-chrome,Google Chrome,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+gparted,GParted,present,candidate-mapping,"[""telemetry"",""self_hosting""]",2
+gps-logger,GPS Logger,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+grafana,Grafana,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+greenbone,Greenbone / OpenVAS,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+hacs,HACS,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+hibp,Have I Been Pwned,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+home-assistant-companion-app,Home Assistant Companion App,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+home-assistant-file-editor,Home Assistant File Editor,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+home-assistant-os-core,Home Assistant OS / Core,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+home-assistant-samba-share,Home Assistant Samba Share,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+home-assistant-terminal-ssh,Home Assistant Terminal & SSH,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+homepage,Homepage,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+htop,htop,present,candidate-mapping,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+imagemagick,ImageMagick,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+immich,Immich,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+influxdb,InfluxDB,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+inkscape,Inkscape,present,candidate-mapping,"[""telemetry"",""self_hosting""]",2
+iperf3,iperf3,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+iptables,iptables,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+joplin-desktop,Joplin Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+joplin-server,Joplin Server,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+jq,jq,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+kali-linux,Kali Linux,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+kasa-integration,Kasa integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+keepassxc,KeePassXC,present,candidate-mapping,"[""self_hosting"",""maintenance""]",2
+kismet,Kismet,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+kiwix,Kiwix,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+klipper,Klipper,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+kraken-desktop,Kraken Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+kraken-mobile-basic-pro,Kraken mobile / basic / Pro,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+libreoffice,LibreOffice,present,candidate-mapping,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+libreoffice-draw,LibreOffice Draw,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+life360-integration,Life360 integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+lm-sensors,lm-sensors,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+lsb-release,lsb-release,present,candidate-mapping,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+lsof,lsof,present,candidate-mapping,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+lucid-app,Lucid.app,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+lynis,Lynis,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mainsail,Mainsail,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+manyfold,Manyfold,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mariadb,MariaDB,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+matrix-synapse,Matrix Synapse,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+matter-server,Matter Server,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+microsoft-powertoys,Microsoft PowerToys,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+midea-dehumidifier-lan,Midea Dehumidifier LAN,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+minio,MinIO,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mkbootimg-tools,mkbootimg tools,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mosquitto-mqtt,Mosquitto MQTT,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mozilla-firefox,Mozilla Firefox,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mqtt-explorer,MQTT Explorer,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mtr,mtr,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+mumble,Mumble,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+mysql,MySQL,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nano,nano,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+neofetch,Neofetch,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+net-tools,net-tools,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+netdata,Netdata,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nextdns,NextDNS,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nfs-utilities,NFS utilities,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nftables,nftables,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nginx-proxy-manager,Nginx Proxy Manager,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nmap,Nmap,present,candidate-mapping,"[""license"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+node-js-and-npm,Node.js and npm,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+node-red,Node-RED,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+notepad,Notepad++,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+notta,Notta,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ntopng,ntopng,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+nut,NUT,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+o-o-shutup10,O&O ShutUp10++,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+obs-studio,OBS Studio,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+octoprint,OctoPrint,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ollama,Ollama,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+open-webui,Open WebUI,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+openhands,OpenHands,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+openscad,OpenSCAD,present,candidate-mapping,"[""telemetry"",""self_hosting""]",2
+openssh-client-and-server,OpenSSH Client and Server,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+openvpn,OpenVPN,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+oracle-virtualbox,Oracle VirtualBox,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+orcaslicer,OrcaSlicer,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+p7zip-full,p7zip-full,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+pciutils,pciutils,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+pdf-arranger,PDF Arranger,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+peace,PEACE,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+photoprism,PhotoPrism,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+pihole,Pi-hole,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+piler,Piler,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+pivpn,PiVPN,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+plasmacam,PlasmaCAM / DesignEdge,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+plocate,plocate,present,candidate-mapping,"[""telemetry"",""self_hosting""]",2
+portainer,Portainer,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+portmaster,Portmaster,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+postgresql,PostgreSQL,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+privategpt,PrivateGPT,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+proton-mail,Proton Mail,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+proton-vpn,Proton VPN,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+proxmox-ve,Proxmox VE,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+prusaslicer,PrusaSlicer,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+putty,PuTTY,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+python-3,Python 3,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+qbittorrent,qBittorrent,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+qdirstat,QDirStat,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+quad9,Quad9,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+rachio-integration,Rachio integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ragflow,RAGFlow,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+raspberry-pi-imager,Raspberry Pi Imager,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+redis,Redis,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+remmina,Remmina,present,candidate-mapping,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+reolink-client,Reolink Client,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+repetier-server,Repetier-Server,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+revo-scan-5-metrox,Revo Scan 5 MetroX,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+rsync,rsync,present,candidate-mapping,"[""telemetry""]",1
+rufus,Rufus,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+runc,runc,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+rustdesk,RustDesk,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+samba,Samba,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+scrcpy,scrcpy,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+scrutiny,Scrutiny,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+semaphore,Semaphore,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+signal,Signal,present,candidate-mapping,"[""offline"",""self_hosting"",""maintenance""]",3
+signcut-draw,SignCut Draw,present,manual-reference,"[""license"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+simplelogin,SimpleLogin,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+spacesniffer,SpaceSniffer,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+stacher7,Stacher7,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+stl-thumbnails,STL Thumbnails,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+suricata,Suricata,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+sweet-home-3d,Sweet Home 3D,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+synology-drive,Synology Drive,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+synology-dsm,Synology DSM,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+tails,Tails,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+tailscale,Tailscale,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+tapo-integration,Tapo integration,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+tcpdump,tcpdump,present,candidate-mapping,"[""pricing"",""telemetry"",""self_hosting"",""maintenance""]",4
+telegram,Telegram,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+terminator,Terminator,present,candidate-mapping,"[""pricing"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",5
+termius,Termius,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+thonny,Thonny,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+tmux,tmux,present,candidate-mapping,"[""pricing"",""telemetry"",""self_hosting"",""maintenance""]",4
+tor-browser,Tor Browser,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+traccar,Traccar,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+traceroute,traceroute,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+tree,tree,present,candidate-mapping,"[""pricing"",""telemetry"",""self_hosting"",""maintenance""]",4
+trivy,Trivy,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+truenas-scale,TrueNAS SCALE,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ubuntu-24-04-lts,Ubuntu 24.04 LTS,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ufw,UFW,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ugos-pro,UGOS Pro,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ugreen-nas-app,UGREEN NAS App,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+ugreen-photos-ai-photo-library,UGREEN Photos / AI Photo Library,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+unattended-upgrades,unattended-upgrades,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+unbound,Unbound,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+unifi-network,UniFi Network,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+universal-android-debloater-ng,Universal Android Debloater NG,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+uptime-kuma,Uptime Kuma,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+usbutils,usbutils,present,candidate-mapping,"[""pricing"",""telemetry"",""self_hosting"",""maintenance""]",4
+valkey,Valkey,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+vaultwarden,Vaultwarden,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+veracrypt,VeraCrypt,present,candidate-mapping,"[""license"",""telemetry"",""self_hosting"",""maintenance""]",4
+vikunja,Vikunja,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+vim,Vim,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+virtualbox-guest-additions,VirtualBox Guest Additions,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+visual-studio-code,Visual Studio Code,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+vlc-media-player,VLC media player,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+vmware-esxi,VMware ESXi,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+vmware-tools-open-vm-tools,VMware Tools / open-vm-tools,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+vmware-workstation,VMware Workstation,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+wazuh,Wazuh,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+wget,wget,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+whois,whois,present,candidate-mapping,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+windows-10,Windows 10,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+windows-powershell,Windows PowerShell,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+windows-remote-desktop,Windows Remote Desktop,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+windows-subsystem-for-linux-2,Windows Subsystem for Linux 2,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+windows-terminal,Windows Terminal,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+windterm,WindTerm,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+winrar,WinRAR,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+winscp,WinSCP,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+wireguard,WireGuard,present,candidate-mapping,"[""offline"",""telemetry"",""maintenance""]",3
+wireshark,Wireshark,present,candidate-mapping,"[""self_hosting""]",1
+wordpress,WordPress,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+xiaomi-cloud-map-extractor,Xiaomi Cloud Map Extractor,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+yt-dlp,yt-dlp,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+yubikey,YubiKey,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+yubikey-manager,YubiKey Manager,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+z-wave-js,Z-Wave JS,missing,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+zeek,Zeek,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+zip-unzip,zip / unzip,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+zsh,Zsh,present,candidate-mapping,"[""telemetry"",""self_hosting""]",2
+zsh-autosuggestions,zsh-autosuggestions,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+zsh-syntax-highlighting,zsh-syntax-highlighting,present,candidate-mapping,"[""telemetry"",""self_hosting"",""maintenance""]",3
+qalculate,Qalculate!,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+killendar,Killendar,present,manual-reference,"[""internet"",""offline"",""self_hosting"",""maintenance""]",4
+lightcal,Lightcal,present,manual-reference,"[""internet"",""offline"",""self_hosting"",""maintenance""]",4
+t-clock-redux,T-Clock Redux,present,manual-reference,"[""license"",""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",8
+desktopclock,DesktopClock,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+flipclock,FlipClock,present,manual-reference,"[""self_hosting"",""maintenance""]",2
+blender,Blender,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+freecad,FreeCAD,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+fritzing,Fritzing,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+meshlab,MeshLab,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+f3d,F3D,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+qelectrotech,QElectroTech,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+chirp,CHIRP,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+mission-planner,Mission Planner,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+advanced-ip-scanner,Advanced IP Scanner,present,manual-reference,"[""license"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+angry-ip-scanner,Angry IP Scanner,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+crystaldiskinfo,CrystalDiskInfo,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+h2testw,H2testw,present,manual-reference,"[""license"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+sd-memory-card-formatter,SD Memory Card Formatter,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+revo-uninstaller,Revo Uninstaller,present,manual-reference,"[""license"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+super-productivity,Super Productivity,present,manual-reference,"[""telemetry"",""self_hosting"",""maintenance""]",3
+drawio-desktop,draw.io Desktop,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+docfetcher,DocFetcher,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+deno,Deno,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+github-desktop,GitHub Desktop,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+tabby-terminal,Tabby,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+exifcleaner,ExifCleaner,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6
+dupeguru,dupeGuru,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+davinci-resolve,DaVinci Resolve,present,manual-reference,"[""license"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+clementine,Clementine,present,manual-reference,"[""pricing"",""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",7
+sharex,ShareX,present,manual-reference,"[""account"",""internet"",""offline"",""telemetry"",""self_hosting"",""maintenance""]",6

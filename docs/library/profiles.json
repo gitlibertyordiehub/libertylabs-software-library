@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "linux-core": {
+      "manager": "apt",
+      "ids": [
+        "curl",
+        "wget",
+        "jq",
+        "nano",
+        "tmux",
+        "htop",
+        "btop",
+        "tree",
+        "lsof",
+        "pciutils",
+        "usbutils",
+        "rsync",
+        "ca-certificates",
+        "gnupg",
+        "lsb-release",
+        "zip-unzip",
+        "git"
+      ]
+    },
+    "linux-networking": {
+      "manager": "apt",
+      "ids": [
+        "nmap",
+        "tcpdump",
+        "iperf3",
+        "net-tools",
+        "dnsutils",
+        "whois",
+        "traceroute",
+        "mtr",
+        "wireguard",
+        "lsof"
+      ]
+    },
+    "linux-desktop": {
+      "manager": "apt",
+      "ids": [
+        "keepassxc",
+        "qdirstat",
+        "flameshot",
+        "libreoffice",
+        "remmina",
+        "vlc-media-player",
+        "audacity",
+        "obs-studio",
+        "ffmpeg",
+        "gimp",
+        "inkscape",
+        "terminator"
+      ]
+    },
+    "linux-development": {
+      "manager": "apt",
+      "ids": [
+        "git",
+        "python-3",
+        "ansible",
+        "jq",
+        "vim",
+        "tmux",
+        "bat",
+        "fd-find"
+      ]
+    },
+    "linux-security": {
+      "manager": "apt",
+      "ids": [
+        "keepassxc",
+        "wireguard",
+        "nmap",
+        "tcpdump",
+        "gnupg"
+      ]
+    },
+    "windows-core": {
+      "manager": "winget",
+      "ids": [
+        "bitwarden",
+        "brave",
+        "signal",
+        "veracrypt",
+        "cryptomator"
+      ]
+    },
+    "windows-wireguard": {
+      "manager": "winget",
+      "ids": [
+        "wireguard"
+      ]
+    },
+    "windows-1password": {
+      "manager": "winget",
+      "ids": [
+        "1password"
+      ]
+    },
+    "linux-maker-vector": {
+      "manager": "apt",
+      "ids": [
+        "inkscape",
+        "gimp"
+      ]
+    }
+  }
+}
