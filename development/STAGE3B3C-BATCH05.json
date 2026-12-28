@@ -1,0 +1,1747 @@
+{
+  "catalog_sha256": "6159f49f31d8ba56057cd6e9c1614be08bd06815fac2a91dad7bce0deda1515e",
+  "entries": [
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://docs.ansible.com/"
+          ],
+          "from": null,
+          "rationale": "Official Ansible documentation identifies the community automation project and provides upstream usage documentation.",
+          "to": "https://docs.ansible.com/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://docs.ansible.com/",
+            "https://github.com/ansible/ansible"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream community Ansible repository identifies its GPL-3.0 license; this classification concerns the community project, not paid enterprise offerings.",
+          "to": "open-source"
+        }
+      },
+      "id": "ansible"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.audacityteam.org/"
+          ],
+          "from": null,
+          "rationale": "The Audacity project website identifies the desktop audio editor and offers official downloads.",
+          "to": "https://www.audacityteam.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://www.audacityteam.org/manual/getting-started/install-audacity/"
+          ],
+          "from": "unknown",
+          "rationale": "The installation guide confirms the desktop editor needs no application account after installation; operating-system installation permissions are separate.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://www.audacityteam.org/manual/getting-started/install-audacity/",
+            "https://www.audacityteam.org/legal/privacy-notice/"
+          ],
+          "from": "unknown",
+          "rationale": "The installation guide documents operation without a connection after installation; the desktop privacy notice describes optional network features.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.audacityteam.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream Audacity website identifies the desktop editor as open source.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://www.audacityteam.org/manual/getting-started/install-audacity/",
+            "https://www.audacityteam.org/legal/privacy-notice/"
+          ],
+          "from": "unknown",
+          "rationale": "The installed editor works offline; online functions such as update checking and optional network services still require connectivity. Partial avoids claiming every online feature works offline.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.audacityteam.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream site identifies the editor as free and provides direct downloads; this does not classify separate online services.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://www.audacityteam.org/legal/privacy-notice/"
+          ],
+          "from": "unknown",
+          "rationale": "The desktop notice describes optional error reports and opt-in UUIDs. Update checking is enabled by default and can be disabled. This is not a claim of zero default network traffic.",
+          "to": "optional"
+        }
+      },
+      "id": "audacity"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/sharkdp/bat"
+          ],
+          "from": null,
+          "rationale": "The canonical upstream repository documents the bat command-line viewer, release downloads and distribution packaging.",
+          "to": "https://github.com/sharkdp/bat"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/sharkdp/bat",
+            "https://github.com/sharkdp/bat/blob/master/NOTICE"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream identifies dual licensing under MIT or Apache-2.0.",
+          "to": "open-source"
+        }
+      },
+      "id": "bat"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/aristocratos/btop"
+          ],
+          "from": null,
+          "rationale": "The upstream btop repository documents the resource monitor and provides project source and releases.",
+          "to": "https://github.com/aristocratos/btop"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/aristocratos/btop"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream repository identifies the Apache-2.0 license for btop.",
+          "to": "open-source"
+        }
+      },
+      "id": "btop"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://packages.debian.org/stable/ca-certificates"
+          ],
+          "from": null,
+          "rationale": "The official Debian stable package page identifies the CA certificate bundle corresponding to the catalog APT package; no universal distribution mapping or certificate trust guarantee is implied.",
+          "to": "https://packages.debian.org/stable/ca-certificates"
+        }
+      },
+      "id": "ca-certificates"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://curl.se/"
+          ],
+          "from": null,
+          "rationale": "Official curl project site documents the command-line transfer tool and libcurl.",
+          "to": "https://curl.se/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://curl.se/docs/copyright.html"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream copyright page describes the permissive curl license; classification applies to curl itself, not all optional linked libraries.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://curl.se/main.html"
+          ],
+          "from": "unknown",
+          "rationale": "The official project describes curl as free software and provides the upstream project without a purchase requirement.",
+          "to": "free"
+        }
+      },
+      "id": "curl"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://packages.debian.org/stable/dnsutils"
+          ],
+          "from": null,
+          "rationale": "Debian stable lists dnsutils as a virtual package with bind9-dnsutils as a provider. This is an authoritative distribution reference, not a verified install mapping for every release.",
+          "to": "https://packages.debian.org/stable/dnsutils"
+        }
+      },
+      "id": "dnsutils"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/sharkdp/fd"
+          ],
+          "from": null,
+          "rationale": "The upstream fd repository documents the fd-find package name used by Debian and Ubuntu; the distribution executable may be fdfind.",
+          "to": "https://github.com/sharkdp/fd"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/sharkdp/fd"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream fd repository identifies dual licensing under MIT or Apache-2.0.",
+          "to": "open-source"
+        }
+      },
+      "id": "fd-find"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://ffmpeg.org/"
+          ],
+          "from": null,
+          "rationale": "The official FFmpeg project site identifies the multimedia framework and links project documentation and downloads.",
+          "to": "https://ffmpeg.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://ffmpeg.org/legal.html"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream describes LGPL licensing with optional GPL-covered components; exact build configuration, optional libraries and patent issues require separate review.",
+          "to": "open-source"
+        }
+      },
+      "id": "ffmpeg"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://flameshot.org/"
+          ],
+          "from": null,
+          "rationale": "The official Flameshot project website identifies the screenshot utility and provides project download information.",
+          "to": "https://flameshot.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://flameshot.org/",
+            "https://github.com/flameshot-org/flameshot"
+          ],
+          "from": "unknown",
+          "rationale": "The project site identifies the utility as open source and the upstream repository identifies GPL-3.0 licensing.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://flameshot.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The project site identifies Flameshot as free software and provides download access.",
+          "to": "free"
+        }
+      },
+      "id": "flameshot"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.gimp.org/"
+          ],
+          "from": null,
+          "rationale": "The project identifies this as its official website for the cross-platform GNU Image Manipulation Program.",
+          "to": "https://www.gimp.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.gimp.org/about/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream About page identifies the project as community-developed software distributed under the GNU GPL.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.gimp.org/about/",
+            "https://www.gimp.org/downloads/index.html"
+          ],
+          "from": "unknown",
+          "rationale": "The project describes the editor as freely distributed and provides direct official downloads without a mandatory payment; separate third-party services are excluded.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://www.gimp.org/about/privacy.html"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream privacy policy states the editor has no trackers or collection of personal data. It describes network requests for updates, remote files and online help; external packages, services and plugins are outside this statement.",
+          "to": "none-documented"
+        }
+      },
+      "id": "gimp"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://git-scm.com/"
+          ],
+          "from": null,
+          "rationale": "The Git project website provides upstream documentation and installation resources for the distributed version control tool.",
+          "to": "https://git-scm.com/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"
+          ],
+          "from": "unknown",
+          "rationale": "The Git book documents initializing a local repository directly; a hosted service account is not needed for local repository use. Authentication can be required for remote services.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"
+          ],
+          "from": "unknown",
+          "rationale": "The official Git book explains that most commands operate on local history and work offline; optional remote synchronization can require network access.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://git-scm.com/about"
+          ],
+          "from": "unknown",
+          "rationale": "The official About page identifies the core Git project as licensed under GPL version 2.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"
+          ],
+          "from": "unknown",
+          "rationale": "Local commits, diffs and history remain available offline; synchronization with an unreachable remote does not. This is not a claim that every feature works offline.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://git-scm.com/",
+            "https://git-scm.com/about"
+          ],
+          "from": "unknown",
+          "rationale": "Git itself is published as a free tool with upstream release downloads; this does not describe paid hosting or other products.",
+          "to": "free"
+        },
+        "privacy.self_hosting": {
+          "evidence": [
+            "https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server"
+          ],
+          "from": "unknown",
+          "rationale": "The official Git book describes setting up a Git server and hosting repositories with SSH independently of third-party hosting.",
+          "to": "supported"
+        }
+      },
+      "id": "git"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.gnupg.org/"
+          ],
+          "from": null,
+          "rationale": "The official GnuPG project site documents its OpenPGP implementation, encryption, signing and key management.",
+          "to": "https://www.gnupg.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.gnupg.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The project states that GnuPG can be used, modified and distributed under the GNU General Public License; this does not classify separate commercial support.",
+          "to": "open-source"
+        }
+      },
+      "id": "gnupg"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://htop.dev/"
+          ],
+          "from": null,
+          "rationale": "The upstream htop project site identifies the interactive process viewer and provides its release and documentation information.",
+          "to": "https://htop.dev/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/htop-dev/htop"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream repository specifies GNU GPL version 2 or any later version.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://htop.dev/downloads.html"
+          ],
+          "from": "unknown",
+          "rationale": "The official download page explicitly describes the source code and distribution binaries as freely obtainable.",
+          "to": "free"
+        }
+      },
+      "id": "htop"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://software.es.net/iperf/"
+          ],
+          "from": null,
+          "rationale": "The ESnet project documentation identifies iperf3 as the current implementation of its network bandwidth measurement tool, distinct from iperf2.",
+          "to": "https://software.es.net/iperf/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/esnet/iperf/discussions/2082",
+            "https://github.com/esnet/iperf/blob/master/LICENSE"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream ESnet release announcement identifies the iperf3 source as redistributable under the three-clause BSD license; separately bundled components may have their own terms.",
+          "to": "open-source"
+        }
+      },
+      "id": "iperf3"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://jqlang.org/"
+          ],
+          "from": null,
+          "rationale": "The upstream jq project site provides the command-line JSON processor documentation, release history and downloads.",
+          "to": "https://jqlang.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://jqlang.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The official project site identifies the program code as MIT-licensed and documentation as CC BY 3.0.",
+          "to": "open-source"
+        }
+      },
+      "id": "jq"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://keepassxc.org/"
+          ],
+          "from": null,
+          "rationale": "The official KeePassXC project website identifies and provides downloads for the cross-platform desktop password manager.",
+          "to": "https://keepassxc.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://keepassxc.org/docs/",
+            "https://keepassxc.org/docs/KeePassXC_GettingStarted"
+          ],
+          "from": "unknown",
+          "rationale": "The documentation describes creating and unlocking a local encrypted database using a master password, without a remote service account. Optional external synchronization can require a separate account.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://keepassxc.org/docs/"
+          ],
+          "from": "unknown",
+          "rationale": "The official FAQ identifies optional opt-in network requests for website icons and describes a compile-time option to omit networking altogether.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://keepassxc.org/",
+            "https://keepassxc.org/docs/KeePassXC_GettingStarted"
+          ],
+          "from": "unknown",
+          "rationale": "The project website and getting-started guide identify GPL version 3 for KeePassXC, with additional component licenses recorded separately.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://keepassxc.org/docs/",
+            "https://keepassxc.org/docs/KeePassXC_GettingStarted"
+          ],
+          "from": "unknown",
+          "rationale": "Local encrypted database operations and password generation do not require the Internet; downloading website icons and synchronizing through a separate cloud provider require connectivity.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://keepassxc.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The official desktop project is described as free with no subscription; external synchronization providers are separate.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://keepassxc.org/",
+            "https://keepassxc.org/docs/"
+          ],
+          "from": "unknown",
+          "rationale": "The publisher describes the desktop application as tracker-free and network access as consent-based. This is an upstream statement, not a traffic audit; optional requests and separately managed sync tools remain possible.",
+          "to": "none-documented"
+        }
+      },
+      "id": "keepassxc"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.libreoffice.org/"
+          ],
+          "from": null,
+          "rationale": "The official Document Foundation LibreOffice website identifies the desktop office suite and supplies downloads and guides.",
+          "to": "https://www.libreoffice.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.libreoffice.org/licenses/"
+          ],
+          "from": "unknown",
+          "rationale": "The official licensing page identifies MPL 2.0 and other open-source component licenses; consult the installed version for exact terms.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.libreoffice.org/",
+            "https://www.libreoffice.org/who-are-we/"
+          ],
+          "from": "unknown",
+          "rationale": "The Document Foundation explicitly offers the suite at no cost; optional donations and separately supplied services are not required to obtain it.",
+          "to": "free"
+        }
+      },
+      "id": "libreoffice"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://packages.debian.org/stable/lsb-release"
+          ],
+          "from": null,
+          "rationale": "The Debian stable package page identifies the minimal implementation of lsb_release, sourced from lsb-release-minimal; the catalog APT mapping remains a candidate for target-specific validation.",
+          "to": "https://packages.debian.org/stable/lsb-release"
+        }
+      },
+      "id": "lsb-release"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/lsof-org/lsof"
+          ],
+          "from": null,
+          "rationale": "The current upstream lsof project repository identifies the open-file listing utility and provides source and releases. Its custom copyright terms are left for a separate license review.",
+          "to": "https://github.com/lsof-org/lsof"
+        }
+      },
+      "id": "lsof"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/traviscross/mtr",
+            "https://packages.debian.org/stable/mtr-tiny"
+          ],
+          "from": null,
+          "rationale": "The upstream repository identifies itself as the official mtr diagnostic project. Debian documents the existing mtr-tiny package as the build without X support.",
+          "to": "https://github.com/traviscross/mtr"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/traviscross/mtr"
+          ],
+          "from": "unknown",
+          "rationale": "The project README identifies mtr as distributed under GNU GPL version 2.",
+          "to": "open-source"
+        }
+      },
+      "id": "mtr"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.nano-editor.org/faq.html"
+          ],
+          "from": null,
+          "rationale": "The official GNU nano FAQ documents the editor, usage and download sources. The verified FAQ is used because the homepage could not be retrieved during this review.",
+          "to": "https://www.nano-editor.org/faq.html"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.nano-editor.org/dist/latest/nano.1.html",
+            "https://metadata.ftp-master.debian.org/changelogs/main/n/nano/nano_8.4-1%2Bdeb13u1_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream manual describes nano as free software; the Debian stable source copyright records GPL version 3 or later for the program.",
+          "to": "open-source"
+        }
+      },
+      "id": "nano"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://sourceforge.net/projects/net-tools/"
+          ],
+          "from": null,
+          "rationale": "The upstream net-tools project page identifies the Linux networking utilities and links its maintained source mirror.",
+          "to": "https://sourceforge.net/projects/net-tools/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://sourceforge.net/projects/net-tools/"
+          ],
+          "from": "unknown",
+          "rationale": "The project page identifies GNU GPL version 2 as the software license. Individual components may have additional notices.",
+          "to": "open-source"
+        }
+      },
+      "id": "net-tools"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://nmap.org/",
+            "https://nmap.org/npsl/"
+          ],
+          "from": null,
+          "rationale": "The official Nmap site supplies the security scanner and reference documentation. Its custom NPSL has extra redistribution provisions; the simplified license field remains unknown pending targeted license review.",
+          "to": "https://nmap.org/"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://nmap.org/download",
+            "https://nmap.org/npsl/"
+          ],
+          "from": "unknown",
+          "rationale": "The project offers standalone Nmap downloads free of charge; the NPSL describes separate commercial OEM licensing for incorporation into proprietary products. This is not permission for unrestricted redistribution.",
+          "to": "free"
+        }
+      },
+      "id": "nmap"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://obsproject.com/"
+          ],
+          "from": null,
+          "rationale": "The official OBS project site provides the desktop recording and live streaming software and platform downloads.",
+          "to": "https://obsproject.com/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://obsproject.com/kb/quick-start-guide",
+            "https://obsproject.com/kb/standard-recording-output-guide"
+          ],
+          "from": "unknown",
+          "rationale": "The official first-run and recording guides document recording locally without signing into an OBS or streaming service account. Some streaming destinations require their own authentication.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://obsproject.com/kb/standard-recording-output-guide"
+          ],
+          "from": "unknown",
+          "rationale": "The official recording guide documents offline recording as distinct from online broadcasting; Internet connectivity is optional for recording to local disk.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://obsproject.com/help"
+          ],
+          "from": "unknown",
+          "rationale": "The official FAQ identifies the OBS Studio software as GPL version 2 and open source.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://obsproject.com/kb/standard-recording-output-guide"
+          ],
+          "from": "unknown",
+          "rationale": "Recording locally works offline, but live Internet broadcasting and network-dependent sources cannot be assumed to work without connectivity.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://obsproject.com/",
+            "https://obsproject.com/help"
+          ],
+          "from": "unknown",
+          "rationale": "The project explicitly offers OBS Studio free of charge for video recording and streaming. External streaming services and third-party plug-ins are separate.",
+          "to": "free"
+        }
+      },
+      "id": "obs-studio"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://mj.ucw.cz/sw/pciutils/"
+          ],
+          "from": null,
+          "rationale": "The upstream author website documents the PCI utilities, their purpose and manual pages.",
+          "to": "https://mj.ucw.cz/sw/pciutils/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/pciutils/pciutils"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream PCI Utilities source repository identifies GNU GPL version 2. Individual files may specify version 2 or later and other component notices.",
+          "to": "open-source"
+        }
+      },
+      "id": "pciutils"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.python.org/"
+          ],
+          "from": null,
+          "rationale": "The official Python Software Foundation project website supplies the language, interpreter and documentation.",
+          "to": "https://www.python.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://docs.python.org/3/tutorial/interpreter.html"
+          ],
+          "from": "unknown",
+          "rationale": "The Python interpreter guide documents direct execution of scripts and interactive commands, with no application service account needed for local operation.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://docs.python.org/3/tutorial/",
+            "https://docs.python.org/3/tutorial/interpreter.html"
+          ],
+          "from": "unknown",
+          "rationale": "The installed interpreter runs local scripts and interactive commands. Optional network-dependent code, remote package downloads and online services require the relevant connectivity.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://docs.python.org/3/license.html"
+          ],
+          "from": "unknown",
+          "rationale": "The Python 3 documentation identifies PSF License Version 2; other incorporated components have separately documented licenses.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://docs.python.org/3/tutorial/",
+            "https://docs.python.org/3/tutorial/interpreter.html"
+          ],
+          "from": "unknown",
+          "rationale": "The interpreter and installed modules can execute local tasks offline; Internet-dependent code or downloading missing packages cannot be assumed to function without a connection.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://docs.python.org/3/tutorial/"
+          ],
+          "from": "unknown",
+          "rationale": "The official tutorial states the interpreter and standard library are freely available as source and binaries; third-party packages and hosting are separate.",
+          "to": "free"
+        }
+      },
+      "id": "python-3"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/shundhammer/qdirstat"
+          ],
+          "from": null,
+          "rationale": "The upstream QDirStat repository identifies the graphical disk-usage analyzer and documents its features and releases.",
+          "to": "https://github.com/shundhammer/qdirstat"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/shundhammer/qdirstat/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream README identifies GPL version 2 for QDirStat.",
+          "to": "open-source"
+        }
+      },
+      "id": "qdirstat"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.remmina.org/"
+          ],
+          "from": null,
+          "rationale": "The official Remmina website documents the remote desktop client, installation and supported protocol plug-ins.",
+          "to": "https://www.remmina.org/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.remmina.org/",
+            "https://gitlab.com/Remmina/Remmina/blob/master/COPYING"
+          ],
+          "from": "unknown",
+          "rationale": "The official site identifies the project as open source and the upstream COPYING file specifies GPL version 2 or later.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.remmina.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The project explicitly describes the client as free of charge; remote desktop endpoints, commercial infrastructure and external services are separate.",
+          "to": "free"
+        }
+      },
+      "id": "remmina"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://rsync.samba.org/"
+          ],
+          "from": null,
+          "rationale": "The official rsync project website provides release information and documentation for the incremental file-transfer utility.",
+          "to": "https://rsync.samba.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://download.samba.org/pub/rsync/rsync.1"
+          ],
+          "from": "unknown",
+          "rationale": "The manpage documents local file copying without any rsync service account. Remote shell or daemon access may require endpoint authentication.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://download.samba.org/pub/rsync/rsync.1"
+          ],
+          "from": "unknown",
+          "rationale": "The manpage specifies both local file transfers and remote shell or daemon transfers. The local operation does not require Internet access.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://rsync.samba.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The project explicitly identifies rsync as open-source software available under the GNU GPL.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://rsync.samba.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream site explicitly says rsync is maintained by the project and documents recent releases; this does not guarantee support for any particular distribution build.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://download.samba.org/pub/rsync/rsync.1"
+          ],
+          "from": "unknown",
+          "rationale": "Local file copying works without a network; transfers to unreachable remote endpoints do not. Offline availability depends on the source and destination.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://rsync.samba.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The project offers freely available source code and release downloads without a mandatory purchase; independent service providers are outside this classification.",
+          "to": "free"
+        },
+        "privacy.self_hosting": {
+          "evidence": [
+            "https://download.samba.org/pub/rsync/rsyncd.conf.5"
+          ],
+          "from": "unknown",
+          "rationale": "The official daemon configuration manpage documents user-managed rsync server configuration, including authentication and module access.",
+          "to": "supported"
+        }
+      },
+      "id": "rsync"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/the-tcpdump-group/tcpdump"
+          ],
+          "from": null,
+          "rationale": "The upstream TCPdump Group repository supplies the packet analysis utility, its source and documentation. The project homepage could not be retrieved during this review.",
+          "to": "https://github.com/the-tcpdump-group/tcpdump"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/the-tcpdump-group/tcpdump/blob/master/tcpdump.1.in"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream manual documents direct reading of local capture files without an application service account; live packet capture may need operating-system permissions.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/the-tcpdump-group/tcpdump/blob/master/tcpdump.1.in"
+          ],
+          "from": "unknown",
+          "rationale": "Local capture-file analysis is documented, and traffic can be captured on accessible interfaces. Public Internet connectivity is not required for local analysis.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/the-tcpdump-group/tcpdump/blob/master/LICENSE"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream license file grants redistribution and modification under BSD three-clause terms, subject to its stated conditions.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/the-tcpdump-group/tcpdump/blob/master/tcpdump.1.in"
+          ],
+          "from": "unknown",
+          "rationale": "Saved pcap and pcapng files can be read locally; live capture requires the relevant interface and network-dependent name resolution cannot be assumed to work offline.",
+          "to": "partial"
+        }
+      },
+      "id": "tcpdump"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://gnome-terminator.org/"
+          ],
+          "from": null,
+          "rationale": "The upstream Terminator project site describes its graphical multi-terminal emulator and links its documentation.",
+          "to": "https://gnome-terminator.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://gnome-terminator.org/",
+            "https://github.com/gnome-terminator/terminator"
+          ],
+          "from": "unknown",
+          "rationale": "The project describes opening and combining local terminal windows; no external account is required for the standalone terminal emulator. Remote shell accounts are separate.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://gnome-terminator.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The application provides terminal window layouts on the local system; remote connections run inside terminals and require their own connectivity. This is scoped to core terminal emulation, not to every plugin.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://gnome-terminator.readthedocs.io/en/latest/licensing.html"
+          ],
+          "from": "unknown",
+          "rationale": "The official licensing documentation identifies GPL version 2 for the application, with separate licenses for bundled libraries, documentation and plugins.",
+          "to": "open-source"
+        }
+      },
+      "id": "terminator"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/tmux/tmux"
+          ],
+          "from": null,
+          "rationale": "The upstream tmux repository provides the terminal multiplexer source and documentation.",
+          "to": "https://github.com/tmux/tmux"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/tmux/tmux/wiki/Getting-Started"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream guide documents creating terminal sessions and running installed local shell programs without a separate cloud or application account; remote login credentials are separate.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/tmux/tmux/wiki/Getting-Started"
+          ],
+          "from": "unknown",
+          "rationale": "Core tmux sessions and their local programs run on the host; Internet connectivity is not a prerequisite for multiplexing local terminals.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/tmux/tmux/blob/master/COPYING"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream COPYING file describes ISC licensing and directs users to individual source-file license notices; this classification concerns the open-source program.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/tmux/tmux/wiki/Getting-Started"
+          ],
+          "from": "unknown",
+          "rationale": "Core local terminal multiplexing, session attachment and detachment are host-local operations. This is scoped to the multiplexer, not remote SSH sessions, third-party plugins or commands run inside it.",
+          "to": "full"
+        }
+      },
+      "id": "tmux"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://traceroute.sourceforge.net/",
+            "https://packages.debian.org/trixie/net/traceroute"
+          ],
+          "from": null,
+          "rationale": "The Linux traceroute project describes the modern implementation and Debian identifies it as the upstream for its traceroute package.",
+          "to": "https://traceroute.sourceforge.net/"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://metadata.ftp-master.debian.org/changelogs/main/t/traceroute/traceroute_2.1.6-1_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "The Debian source copyright records GPL version 2 or later for the program and LGPL version 2.1 or later for the support library.",
+          "to": "open-source"
+        }
+      },
+      "id": "traceroute"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/Old-Man-Programmer/tree",
+            "https://packages.debian.org/stable/tree"
+          ],
+          "from": null,
+          "rationale": "The maintainer-provided repository identifies the Unix/Linux tree command. Debian confirms the corresponding directory-listing utility.",
+          "to": "https://github.com/Old-Man-Programmer/tree"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://packages.debian.org/stable/tree"
+          ],
+          "from": "unknown",
+          "rationale": "The package documentation describes direct recursive directory listing on the host; no application service account is needed, though filesystem permissions apply.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://packages.debian.org/stable/tree"
+          ],
+          "from": "unknown",
+          "rationale": "Listing accessible local directories is a filesystem operation that does not require Internet access; remote-mounted directories are subject to their own connectivity.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/Old-Man-Programmer/tree"
+          ],
+          "from": "unknown",
+          "rationale": "The maintainer repository identifies GPL version 2 licensing for the Unix/Linux tree utility.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://packages.debian.org/stable/tree"
+          ],
+          "from": "unknown",
+          "rationale": "Core recursive directory listing and terminal output are local functions. This does not guarantee availability of disconnected network mounts or files outside local permissions.",
+          "to": "full"
+        }
+      },
+      "id": "tree"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/gregkh/usbutils",
+            "https://github.com/gregkh/usbutils/blob/master/README.md"
+          ],
+          "from": null,
+          "rationale": "The upstream README positively identifies this repository as a maintainer-supported source location and describes the USB host utilities.",
+          "to": "https://github.com/gregkh/usbutils"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/gregkh/usbutils/blob/master/README.md",
+            "https://packages.debian.org/en/stable/utils/usbutils"
+          ],
+          "from": "unknown",
+          "rationale": "The host utilities query locally attached USB devices and do not need a vendor service account; operating-system device permissions may apply.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/gregkh/usbutils/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream README describes local USB host inspection using installed system libraries, without an Internet prerequisite for enumerating attached hardware.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://metadata.ftp-master.debian.org/changelogs//main/u/usbutils/usbutils_018-2_copyright",
+            "https://archlinux.org/packages/core/x86_64/usbutils/"
+          ],
+          "from": "unknown",
+          "rationale": "Distribution copyright and license records document several open-source licenses including GPL-2.0, LGPL and MIT; exact terms differ among files and components.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/gregkh/usbutils/blob/master/README.md",
+            "https://packages.debian.org/en/stable/utils/usbutils"
+          ],
+          "from": "unknown",
+          "rationale": "Core USB device inspection is performed against attached hardware on the host. This assumes required libraries and available hardware identification data are already installed; external updates are excluded.",
+          "to": "full"
+        }
+      },
+      "id": "usbutils"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.vim.org/"
+          ],
+          "from": null,
+          "rationale": "The official project site supplies Vim documentation, downloads and community resources.",
+          "to": "https://www.vim.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://vimhelp.org/editing.txt.html"
+          ],
+          "from": "unknown",
+          "rationale": "The reference manual describes local editing of files and buffers directly, without an application service account. Website accounts and remote hosts are separate.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://vimhelp.org/editing.txt.html",
+            "https://vimhelp.org/pi_netrw.txt.html"
+          ],
+          "from": "unknown",
+          "rationale": "Local editing is independent of Internet connectivity; the documented netrw extension supports optional remote file access using network protocols.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.vim.org/others.php",
+            "https://github.com/vim/vim/blob/master/LICENSE"
+          ],
+          "from": "unknown",
+          "rationale": "The project expressly describes Vim as open-source charityware and its repository contains the Vim License. This is not a claim that the entire program uses GPL terms.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://vimhelp.org/editing.txt.html",
+            "https://vimhelp.org/pi_netrw.txt.html"
+          ],
+          "from": "unknown",
+          "rationale": "Local buffers and files can be edited offline, while remote file operations need a reachable endpoint. External plugins and dependency downloads are outside this classification.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.vim.org/others.php",
+            "https://vimhelp.org/uganda.txt.html"
+          ],
+          "from": "unknown",
+          "rationale": "Vim is offered without required payment; its reference manual encourages voluntary charity donations.",
+          "to": "free"
+        }
+      },
+      "id": "vim"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://docs.videolan.me/vlc-user/en/lore/vlc/about.html"
+          ],
+          "from": null,
+          "rationale": "The VideoLAN user documentation identifies VLC and its download site. The primary homepage was not retrievable; this official documentation page is a verified fallback. The privacy policy could not be retrieved directly, so telemetry remains unknown.",
+          "to": "https://docs.videolan.me/vlc-user/en/lore/vlc/about.html"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/video.html"
+          ],
+          "from": "unknown",
+          "rationale": "The official desktop guide describes playing a local video file directly with the application, without a VLC service account. Remote content providers may require authentication.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/video.html",
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/tipsandtricks/"
+          ],
+          "from": "unknown",
+          "rationale": "The desktop documentation distinguishes playing local video from network streaming and other online functionality; local playback does not require Internet access.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/videolan/vlc/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream README describes the player under GPL terms and libVLC under LGPL terms; exact build dependencies may affect applicable terms.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/video.html",
+            "https://docs.videolan.me/vlc-user/desktop/3.0/en/basic/tipsandtricks/"
+          ],
+          "from": "unknown",
+          "rationale": "Supported local media files can be played without Internet access. Network streams and optional Internet-based features depend on the relevant connection.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://docs.videolan.me/vlc-user/en/lore/vlc/about.html"
+          ],
+          "from": "unknown",
+          "rationale": "VideoLAN documentation explicitly describes the media player and its downloads as free of charge. Third-party streaming subscriptions are independent.",
+          "to": "free"
+        }
+      },
+      "id": "vlc-media-player"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://packages.debian.org/trixie/web/wget"
+          ],
+          "from": null,
+          "rationale": "The official Debian stable package page identifies GNU Wget, distinguishes it from Wget2 and links the upstream GNU homepage. Direct retrieval of the GNU homepage was unavailable during review.",
+          "to": "https://packages.debian.org/trixie/web/wget"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://metadata.ftp-master.debian.org/changelogs/main/w/wget/wget_1.25.0-2_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "The Debian stable package copyright identifies the program as released under GPL and references the GPL version 3 license text.",
+          "to": "open-source"
+        }
+      },
+      "id": "wget"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/rfc1036/whois",
+            "https://packages.debian.org/stable/whois"
+          ],
+          "from": null,
+          "rationale": "The Debian maintainer source repository identifies the intelligent WHOIS client; the corresponding Debian package documentation describes the online WHOIS query client.",
+          "to": "https://github.com/rfc1036/whois"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/rfc1036/whois"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream repository identifies GPL version 2 as its software license; individual source files may have their own license notices.",
+          "to": "open-source"
+        }
+      },
+      "id": "whois"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://infozip.sourceforge.net/",
+            "https://packages.debian.org/stable/unzip",
+            "https://packages.debian.org/stable/utils/zip"
+          ],
+          "from": null,
+          "rationale": "Debian identifies Info-ZIP as the upstream project for these paired archive utilities. The upstream homepage identifies Zip and UnZip; the historical project site is not a recommendation to install an old binary.",
+          "to": "https://infozip.sourceforge.net/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/zip/zip.1.en.html",
+            "https://manpages.debian.org/trixie/unzip/unzip.1.en.html"
+          ],
+          "from": "unknown",
+          "rationale": "The installed command-line tools directly create, list, test and extract local archive files without a vendor account; filesystem permissions still apply.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/zip/zip.1.en.html",
+            "https://manpages.debian.org/trixie/unzip/unzip.1.en.html"
+          ],
+          "from": "unknown",
+          "rationale": "The documented local archive operations use files and directories on the host, without needing an Internet connection after installation.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://infozip.sourceforge.net/license.html"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream BSD-derived Info-ZIP license covers Zip 2.3 and later and UnZip 5.41 and later, except where otherwise stated.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/zip/zip.1.en.html",
+            "https://manpages.debian.org/trixie/unzip/unzip.1.en.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core compression, extraction, listing and archive integrity testing operate on accessible local files. Package acquisition, remote mounts and third-party software are excluded.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://infozip.sourceforge.net/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream project explicitly provides free Zip and UnZip utilities; unrelated commercial ZIP software is excluded.",
+          "to": "free"
+        }
+      },
+      "id": "zip-unzip"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://support.1password.com/sync/"
+          ],
+          "from": "unknown",
+          "rationale": "The current membership-based apps are initialized by signing into a 1Password account, as documented in the sync guide.",
+          "to": "required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://support.1password.com/sync/"
+          ],
+          "from": "unknown",
+          "rationale": "The membership requires sign-in and synchronization, but the vendor documents temporary disconnected access after synchronization. This is not a fully disconnected installation model.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://1password.com/legal/terms-of-service"
+          ],
+          "from": "unknown",
+          "rationale": "The service terms reserve ownership of application and service code and restrict copying and modification; this describes the commercial password manager, not separately licensed open-source components.",
+          "to": "proprietary"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://support.1password.com/sync/"
+          ],
+          "from": "unknown",
+          "rationale": "Previously synchronized data remains available during temporary disconnection; new account setup and cross-device synchronization require connectivity.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://1password.com/pricing/personal"
+          ],
+          "from": "unknown",
+          "rationale": "The personal membership page lists paid individual and family subscriptions with a fourteen-day trial, not a permanent free tier for those memberships.",
+          "to": "paid"
+        }
+      },
+      "id": "1password"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://bitwarden.com/help/create-bitwarden-account/",
+            "https://bitwarden.com/help/getting-started-desktop/"
+          ],
+          "from": "unknown",
+          "rationale": "The password-manager vault uses a Bitwarden account on the selected server. A self-hosted instance still uses accounts.",
+          "to": "required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://bitwarden.com/help/using-bitwarden-offline/",
+            "https://bitwarden.com/help/hosting-faqs/"
+          ],
+          "from": "unknown",
+          "rationale": "An unlocked client can read cached items while offline; account establishment, writes and synchronization need server reachability. An appropriately configured self-hosted server can be reached locally rather than through the public Internet.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/bitwarden/clients/blob/main/LICENSE.txt"
+          ],
+          "from": "unknown",
+          "rationale": "The client repository uses GPLv3 by default with a separately licensed Bitwarden License directory. Classification is for the open-source client core, not all proprietary features or server components.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://bitwarden.com/help/using-bitwarden-offline/"
+          ],
+          "from": "unknown",
+          "rationale": "The official offline guide documents read-only operation of unlocked apps. Edits, new items, attachments, Sends and imports are not available in this mode.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://bitwarden.com/products/personal/"
+          ],
+          "from": "unknown",
+          "rationale": "The official personal product page offers a free password manager and paid plans with additional features; hosting and enterprise costs are separate.",
+          "to": "freemium"
+        },
+        "privacy.self_hosting": {
+          "evidence": [
+            "https://bitwarden.com/help/hosting-faqs/"
+          ],
+          "from": "unknown",
+          "rationale": "Bitwarden documents its official self-hosted server deployments. Third-party alternatives such as Vaultwarden are not guaranteed to provide complete client compatibility or vendor support.",
+          "to": "supported"
+        }
+      },
+      "id": "bitwarden"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://brave.com/blog/brave-accounts/",
+            "https://brave.com/en/"
+          ],
+          "from": "unknown",
+          "rationale": "The regular browser does not require a Brave account. The vendor documents optional Brave Accounts and continued support for account-less synchronization; external websites and optional paid services may need accounts.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://brave.com/en/"
+          ],
+          "from": "unknown",
+          "rationale": "The browser is based on Chromium and the vendor identifies its own client code as MPL 2.0. Separate services and third-party components may have other terms.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://brave.com/en/"
+          ],
+          "from": "unknown",
+          "rationale": "The publisher states that the regular Brave browser is free to use; separately marketed subscriptions, paid services and editions are not included in this classification.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://support.brave.app/hc/en-us/articles/38305898674957-How-do-I-hide-or-disable-features-in-Brave",
+            "https://brave.com/privacy/browser/"
+          ],
+          "from": "unknown",
+          "rationale": "Brave documents controls for disabling crash logs, its product analytics and the daily usage ping. Optional does not mean disabled by default or that no other network requests occur.",
+          "to": "optional"
+        }
+      },
+      "id": "brave"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/cryptomator/cryptomator",
+            "https://docs.cryptomator.org/desktop/adding-vaults/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream desktop project describes client-side local vaults without accounts. A cloud storage provider or team Hub may separately require an account.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://docs.cryptomator.org/desktop/network/",
+            "https://docs.cryptomator.org/desktop/adding-vaults/"
+          ],
+          "from": "unknown",
+          "rationale": "The desktop network guide states that ordinary vault operations do not require connectivity. Update checks and error lookups are optional network features; Hub vault unlocking requires access to the Hub.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/cryptomator/cryptomator"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream desktop project is available under GPLv3, with an additional commercial licensing option for independent vendors and resellers.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://docs.cryptomator.org/desktop/network/",
+            "https://docs.cryptomator.org/desktop/adding-vaults/"
+          ],
+          "from": "unknown",
+          "rationale": "Ordinary password-protected local vaults can operate disconnected when the data is present locally. Cloud synchronization, update checks and Hub-dependent unlocks require the relevant network connection.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/cryptomator/cryptomator",
+            "https://cryptomator.org/supporter-cert/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream desktop encryption project is provided without charge. Optional supporter benefits, separately priced mobile applications and team Hub offerings are not included in this classification.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://docs.cryptomator.org/desktop/error-handling/",
+            "https://docs.cryptomator.org/desktop/network/"
+          ],
+          "from": "unknown",
+          "rationale": "Desktop documentation describes consent-based error lookups and error reports; optional update checks are also documented. This is scoped to the described diagnostic feature, not a complete traffic audit.",
+          "to": "optional"
+        }
+      },
+      "id": "cryptomator"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://support.signal.org/hc/en-us/articles/5286774014362-Cost-to-use-Signal",
+            "https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+          ],
+          "from": "unknown",
+          "rationale": "Signal requires registration, including a verification SMS or call for the primary registration; the desktop client is linked to a registered primary device.",
+          "to": "required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://support.signal.org/hc/en-us/articles/5286774014362-Cost-to-use-Signal",
+            "https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+          ],
+          "from": "unknown",
+          "rationale": "The messaging service uses mobile data or Wi-Fi to communicate; a linked desktop requires connectivity for message delivery. This is scoped to core live messaging, not local history access.",
+          "to": "required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/signalapp/Signal-Desktop"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream Signal Desktop repository identifies its license as GNU AGPLv3. This is the desktop client license, not a statement about service deployment or third-party components.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://support.signal.org/hc/en-us/articles/5286774014362-Cost-to-use-Signal",
+            "https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+          ],
+          "from": "unknown",
+          "rationale": "The publisher confirms core messaging is free and donation-supported. Optional paid secure backup plans and carrier data charges are outside this core desktop messaging classification.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://support.signal.org/hc/en-us/articles/5286774014362-Cost-to-use-Signal"
+          ],
+          "from": "unknown",
+          "rationale": "The publisher expressly states that its messaging service does not track users. This is a vendor statement about tracking, not independent verification of zero diagnostic, operational or network data.",
+          "to": "none-documented"
+        }
+      },
+      "id": "signal"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://veracrypt.io/en/Beginner%27s%20Tutorial.html"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream tutorial documents creating and mounting a local encrypted file container with a password directly in the desktop application, without an online application account.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://veracrypt.io/en/Home.html",
+            "https://veracrypt.io/en/Beginner%27s%20Tutorial.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core file-container, partition and disk encryption operations use locally accessible storage after installation; no Internet connection is required for those documented operations.",
+          "to": "not-required"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://veracrypt.io/en/Home.html",
+            "https://veracrypt.io/en/Beginner%27s%20Tutorial.html"
+          ],
+          "from": "unknown",
+          "rationale": "Creating and mounting locally stored encrypted containers and reading or writing their contents are host-local operations. This classification excludes download, updates and remote storage availability.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://veracrypt.io/en/Home.html"
+          ],
+          "from": "unknown",
+          "rationale": "The current project documentation describes VeraCrypt disk encryption as free; this does not classify its mixed Apache and TrueCrypt licensing or imply commercial support is free.",
+          "to": "free"
+        }
+      },
+      "id": "veracrypt"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://www.wireguard.com/quickstart/"
+          ],
+          "from": "unknown",
+          "rationale": "WireGuard peers are configured with locally generated keys, peer public keys and endpoints, rather than a mandatory WireGuard vendor account. Managed third-party VPN services may impose their own accounts.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://www.wireguard.com/quickstart/"
+          ],
+          "from": "unknown",
+          "rationale": "The official quick start documents user-configured IP-addressed peers, including a private-address pairing. Peers require network reachability, but the underlying IP network need not be the public Internet.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.wireguard.com/"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream identifies GPLv2 for kernel components, with MIT, BSD, Apache 2.0 or GPL licenses for other project components according to context.",
+          "to": "open-source"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.wireguard.com/install/",
+            "https://www.wireguard.com/",
+            "https://apps.apple.com/us/app/wireguard/id1451685025"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream software is distributed directly or through package managers, and the official Mac client is listed as free. Hosting, Internet service and commercial VPN providers are separate.",
+          "to": "free"
+        },
+        "privacy.self_hosting": {
+          "evidence": [
+            "https://www.wireguard.com/",
+            "https://www.wireguard.com/quickstart/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream software supports direct user-managed peer interfaces, keys and endpoints. Operators may run their own VPN gateway; this is not a subscription to a managed VPN service.",
+          "to": "supported"
+        }
+      },
+      "id": "wireguard"
+    },
+    {
+      "changes": {
+        "privacy.account": {
+          "evidence": [
+            "https://inkscape.org/learn/tutorials/",
+            "https://inkscape.org/release/inkscape-1.4.4/"
+          ],
+          "from": "unknown",
+          "rationale": "The installed editor provides local vector drawing and interactive bundled tutorials without an application account. Website, gallery and third-party service accounts are separate.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://inkscape.org/learn/tutorials/",
+            "https://inkscape.org/release/inkscape-1.4.4/"
+          ],
+          "from": "unknown",
+          "rationale": "Core vector drawing and local document editing are available in the installed application, including the built-in interactive tutorials. Downloads, online content and third-party extensions may require connectivity.",
+          "to": "not-required"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://inkscape.org/release/inkscape-1.4.4/",
+            "https://inkscape.org/news/2026/12/02/calling-for-testers-for-inkscape-15alpha/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream project published a stable maintenance release in May 2026 and announced an alpha test in December 2026. This describes active development, not a guarantee of support for every packaged version.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://inkscape.org/learn/tutorials/",
+            "https://inkscape.org/release/inkscape-1.4.4/"
+          ],
+          "from": "unknown",
+          "rationale": "Core local vector drawing and editing with installed fonts, assets and tools can be performed disconnected. Online resources, remote linked assets and optional extensions are outside this classification.",
+          "to": "full"
+        }
+      },
+      "id": "inkscape"
+    }
+  ],
+  "profiles_sha256": "854d70c9b7ea975e27bd23df858beb6b50487fb99169b4c23ab6a4a588cef683",
+  "reviewed_on": "2026-12-27",
+  "schema_version": 1
+}

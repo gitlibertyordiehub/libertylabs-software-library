@@ -42,3 +42,11 @@ Catalog inclusion is not a security certification. Obtain software from its offi
 [Contributing](CONTRIBUTING.md) · [Community conduct](CODE_OF_CONDUCT.md) · [Acknowledgments](ACKNOWLEDGMENTS.md) · [Changelog](CHANGELOG.md)
 
 Roadmap: software inventory, catalog reconciliation, Windows/Linux provisioning, self-hosted services and recovery automation. No affiliation with listed vendors is implied. Third-party software retains its own license.
+
+
+## Unified software library v1.1.0
+
+The unified catalog includes 301 records, 9 candidate profiles and a browser-based deployment-plan builder. The original cybersecurity library and installer remain unchanged. No unified automated installer is included.
+
+- [Unified catalog source and exports](docs/library/)
+- [v1.1.0 release notes](docs/library/RELEASE-NOTES.md)

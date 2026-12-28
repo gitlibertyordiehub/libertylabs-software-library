@@ -1,0 +1,714 @@
+{
+  "catalog_sha256": "6159f49f31d8ba56057cd6e9c1614be08bd06815fac2a91dad7bce0deda1515e",
+  "entries": [
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch"
+          ],
+          "from": null,
+          "rationale": "The upstream Fastfetch repository identifies the system information tool, its supported platforms, source code, documentation and official builds.",
+          "to": "https://github.com/fastfetch-cli/fastfetch"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch"
+          ],
+          "from": "unknown",
+          "rationale": "The standalone command-line program retrieves host information and presents it in the terminal; no Fastfetch vendor account is required for this use.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch",
+            "https://github.com/fastfetch-cli/fastfetch/wiki/Modules-Weather"
+          ],
+          "from": "unknown",
+          "rationale": "Local host-information retrieval does not need the public Internet. Optional modules, including weather, make network requests to an external service.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch",
+            "https://github.com/fastfetch-cli/fastfetch/blob/dev/LICENSE"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream repository and license identify the Fastfetch code as MIT-licensed, subject to applicable third-party component terms.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch",
+            "https://github.com/fastfetch-cli/fastfetch/releases"
+          ],
+          "from": "unknown",
+          "rationale": "The project describes itself as maintained and publishes recent releases with features and bug fixes. This is upstream activity, not a guarantee that a distribution package is current.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch",
+            "https://github.com/fastfetch-cli/fastfetch/wiki/Modules-Weather"
+          ],
+          "from": "unknown",
+          "rationale": "Installed local system-information modules work disconnected; the weather module requires a network connection. Custom modules and externally sourced data can have additional requirements.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/fastfetch-cli/fastfetch/blob/dev/LICENSE",
+            "https://github.com/fastfetch-cli/fastfetch/releases"
+          ],
+          "from": "unknown",
+          "rationale": "The MIT license grants use without a license fee, and the upstream releases provide downloadable builds without a subscription. Separately supplied services are excluded.",
+          "to": "free"
+        }
+      },
+      "id": "fastfetch"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://nicolargo.github.io/glances/",
+            "https://github.com/nicolargo/glances"
+          ],
+          "from": null,
+          "rationale": "The project website identifies Glances, its supported platforms, and links to upstream documentation and installation methods.",
+          "to": "https://nicolargo.github.io/glances/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/nicolargo/glances/blob/develop/docs/glances.rst",
+            "https://nicolargo.github.io/glances/"
+          ],
+          "from": "unknown",
+          "rationale": "Documented standalone terminal monitoring runs directly on the host without a vendor account. Authentication and accounts for remote monitors, exports and external services are separate.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/nicolargo/glances/blob/develop/docs/glances.rst",
+            "https://nicolargo.github.io/glances/"
+          ],
+          "from": "unknown",
+          "rationale": "Standalone monitoring obtains local system statistics. Remote client/server access, web UI access from another host and external exporters require the relevant network connectivity, not necessarily the public Internet.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/nicolargo/glances"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream project README identifies the Glances license as GNU LGPL version 3; dependencies and optional services may have separate terms.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://github.com/nicolargo/glances/releases"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream release notes describe recent Glances bug-fix releases, including 5.0.1. This does not select a version or imply compatibility with an existing Home Assistant integration.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/nicolargo/glances/blob/develop/docs/glances.rst",
+            "https://nicolargo.github.io/glances/"
+          ],
+          "from": "unknown",
+          "rationale": "The standalone terminal monitor and local statistics export can operate disconnected; remote dashboards, exporters and network-dependent integrations may not.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/nicolargo/glances",
+            "https://nicolargo.github.io/glances/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream open-source repository and project installation instructions provide Glances without a required subscription. Sponsorship is voluntary; external export infrastructure can incur costs.",
+          "to": "free"
+        },
+        "privacy.self_hosting": {
+          "evidence": [
+            "https://github.com/nicolargo/glances/blob/develop/docs/glances.rst",
+            "https://nicolargo.github.io/glances/"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream documents user-operated server mode, built-in web interface and an API for remote clients. This is support for running one’s own monitoring instance, not evidence of secure default exposure.",
+          "to": "supported"
+        }
+      },
+      "id": "glances"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://savannah.gnu.org/projects/screen/",
+            "https://manpages.debian.org/trixie/screen/screen.1.en.html",
+            "https://packages.debian.org/trixie/screen",
+            "https://metadata.ftp-master.debian.org/changelogs/main/s/screen/screen_4.9.1-3_copyright"
+          ],
+          "from": null,
+          "rationale": "The packaged upstream man page explicitly names this Savannah project homepage; Debian package metadata and copyright record corroborate it. Direct retrieval of Savannah was unavailable during this research.",
+          "to": "https://savannah.gnu.org/projects/screen/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/screen/screen.1.en.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core terminal multiplexing and session management run as local host processes, without a separate Screen vendor account. Host login and permissions still apply.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/screen/screen.1.en.html"
+          ],
+          "from": "unknown",
+          "rationale": "The terminal manager creates and manages processes on the host; connection to the public Internet is not needed for local terminal sessions.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/screen/screen.1.en.html",
+            "https://metadata.ftp-master.debian.org/changelogs/main/s/screen/screen_4.9.1-3_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "The packaged upstream man page and Debian copyright record identify GNU Screen as GPL version 3 or later.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://manpages.debian.org/trixie/screen/screen.1.en.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core terminal multiplexing, local session detachment, reattachment and scrollback use host-local processes. Remote SSH connections and network-dependent programs run inside sessions are outside this classification.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://packages.debian.org/trixie/screen",
+            "https://manpages.debian.org/trixie/screen/screen.1.en.html",
+            "https://metadata.ftp-master.debian.org/changelogs/main/s/screen/screen_4.9.1-3_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "The free software is available through Debian’s package and source distribution without a required subscription or application fee.",
+          "to": "free"
+        }
+      },
+      "id": "gnu-screen"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://gparted.org/"
+          ],
+          "from": null,
+          "rationale": "The GParted project’s official homepage identifies the disk partition editor and provides documentation, release and download links.",
+          "to": "https://gparted.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://gparted.org/",
+            "https://gparted.org/livecd.php"
+          ],
+          "from": "unknown",
+          "rationale": "The partition editor can run from local boot media without a vendor account; the live operating system has its own local login and partition changes may require elevated privileges.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://gparted.org/",
+            "https://gparted.org/livecd.php"
+          ],
+          "from": "unknown",
+          "rationale": "Local partition operations can be performed from prepared bootable CD or USB media. Downloading the image, network boot and optional external resources are separate.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://gparted.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The official homepage identifies GParted as GPL version 2 or later free software.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://gparted.org/news.php"
+          ],
+          "from": "unknown",
+          "rationale": "The official project news documents stable GParted Live releases during 2026, including updates containing GParted 1.8.1. This does not pin the packaged version.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://gparted.org/",
+            "https://gparted.org/livecd.php"
+          ],
+          "from": "unknown",
+          "rationale": "Core supported local disk-partition operations can run offline when the application and necessary filesystem tools are already available. Network boot or remote storage may need connectivity.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://gparted.org/",
+            "https://gparted.org/faq.php"
+          ],
+          "from": "unknown",
+          "rationale": "The project explicitly states that a fee is not required to use GParted; donations are voluntary.",
+          "to": "free"
+        }
+      },
+      "id": "gparted"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/lm-sensors/lm-sensors"
+          ],
+          "from": null,
+          "rationale": "The upstream lm-sensors repository identifies the Linux userspace sensor tools and libsensors library.",
+          "to": "https://github.com/lm-sensors/lm-sensors"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/lm-sensors/lm-sensors"
+          ],
+          "from": "unknown",
+          "rationale": "The documented sensors utility queries host sensor readings directly. No lm-sensors vendor account is required; hardware detection and particular operations may need operating-system privileges.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/lm-sensors/lm-sensors"
+          ],
+          "from": "unknown",
+          "rationale": "The userspace utilities interact with Linux hardware monitoring drivers and locally attached sensors. Core sensor queries do not need public Internet access.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/lm-sensors/lm-sensors",
+            "https://github.com/lm-sensors/lm-sensors/blob/master/lib/sensors.h",
+            "https://github.com/lm-sensors/lm-sensors/blob/master/prog/detect/sensors-detect"
+          ],
+          "from": "unknown",
+          "rationale": "The project identifies GPL-licensed sensor detection utilities and LGPL-licensed libsensors code; file-specific notices apply.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/lm-sensors/lm-sensors"
+          ],
+          "from": "unknown",
+          "rationale": "Installed sensor-reading and local monitoring tools work disconnected if the kernel exposes the relevant hardware and needed drivers and libraries are present. External integrations are outside this scope.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/lm-sensors/lm-sensors",
+            "https://github.com/lm-sensors/lm-sensors/blob/master/lib/sensors.h",
+            "https://github.com/lm-sensors/lm-sensors/blob/master/prog/detect/sensors-detect"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream makes the GPL and LGPL program and library sources publicly available; no required vendor subscription is described for the Linux sensor tools.",
+          "to": "free"
+        }
+      },
+      "id": "lm-sensors"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://openscad.org/"
+          ],
+          "from": null,
+          "rationale": "The upstream OpenSCAD project website identifies the desktop solid 3D CAD modeller and links to official downloads and documentation.",
+          "to": "https://openscad.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://openscad.org/about.html",
+            "https://files.openscad.org/documentation/manual/Using_OpenSCAD_in_a_command_line_environment.html"
+          ],
+          "from": "unknown",
+          "rationale": "The documented desktop and command-line modeller reads a local script and renders or exports a model without a vendor account; online model communities may require separate accounts.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://openscad.org/about.html",
+            "https://files.openscad.org/documentation/manual/Using_OpenSCAD_in_a_command_line_environment.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core modelling, rendering and file export operate on local script files and installed libraries. Downloads, online resources and externally sourced libraries are separate.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://openscad.org/about.html",
+            "https://github.com/openscad/openscad/blob/master/COPYING"
+          ],
+          "from": "unknown",
+          "rationale": "The project identifies GNU GPL version 2 and the repository includes the license with a CGAL linking exception; component-specific notices remain applicable.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://openscad.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The official homepage identifies a November 2026 release candidate, evidence of ongoing upstream development despite the older stable release line; this does not recommend installing prerelease builds.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://openscad.org/about.html",
+            "https://files.openscad.org/documentation/manual/Using_OpenSCAD_in_a_command_line_environment.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core CAD script evaluation and supported local model export are available offline when dependencies and geometry assets are already present. This excludes online libraries and third-party services.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://openscad.org/",
+            "https://openscad.org/about.html"
+          ],
+          "from": "unknown",
+          "rationale": "The project provides the desktop CAD program as free software with freely available downloads; unrelated hosted CAD services, assets and paid training are separate.",
+          "to": "free"
+        }
+      },
+      "id": "openscad"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://plocate.sesse.net/",
+            "https://packages.debian.org/trixie/plocate"
+          ],
+          "from": null,
+          "rationale": "The upstream author’s site identifies plocate, lists the source download, and links the tool and database-update manuals.",
+          "to": "https://plocate.sesse.net/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://plocate.sesse.net/plocate.1.html",
+            "https://plocate.sesse.net/updatedb.8.html"
+          ],
+          "from": "unknown",
+          "rationale": "The command searches a filesystem index and relies on local filesystem permissions rather than a plocate vendor account. Index creation may require system privileges.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://plocate.sesse.net/plocate.1.html",
+            "https://plocate.sesse.net/updatedb.8.html"
+          ],
+          "from": "unknown",
+          "rationale": "Local database generation and filename search are host-local operations and require no public Internet connection; network-mounted paths have their own dependencies.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://metadata.ftp-master.debian.org/changelogs/main/p/plocate/plocate_1.1.23-1_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "Debian’s packaged source copyright record specifies GPL-2-or-later generally and GPL-2 for identified files; this does not alter their individual terms.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://plocate.sesse.net/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream author’s project site records an updated release in September 2026. This is maintenance evidence for upstream, not proof of the version on a given distribution.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://plocate.sesse.net/plocate.1.html",
+            "https://plocate.sesse.net/updatedb.8.html"
+          ],
+          "from": "unknown",
+          "rationale": "The installed tools can build and query a local file index offline; availability and freshness of files depend on the index and underlying filesystem.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://plocate.sesse.net/",
+            "https://packages.debian.org/trixie/plocate",
+            "https://metadata.ftp-master.debian.org/changelogs/main/p/plocate/plocate_1.1.23-1_copyright"
+          ],
+          "from": "unknown",
+          "rationale": "Upstream and Debian provide the GPL-licensed tool and source for download without a required application subscription.",
+          "to": "free"
+        }
+      },
+      "id": "plocate"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://www.wireshark.org/"
+          ],
+          "from": null,
+          "rationale": "The Wireshark project homepage identifies the network protocol analyzer and official application downloads.",
+          "to": "https://www.wireshark.org/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://www.wireshark.org/",
+            "https://www.wireshark.org/docs/wsug_html_chunked/ChIOOpenSection.html"
+          ],
+          "from": "unknown",
+          "rationale": "Opening a saved local capture is a documented standalone action without a vendor account. Live capture requires the relevant operating-system permissions.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://www.wireshark.org/",
+            "https://www.wireshark.org/docs/wsug_html_chunked/ChIOOpenSection.html"
+          ],
+          "from": "unknown",
+          "rationale": "Local capture-file analysis does not need public Internet access. Live capture requires the relevant network interface and optional network-dependent operations require connectivity.",
+          "to": "optional"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://www.wireshark.org/",
+            "https://www.wireshark.org/download/docs/faq"
+          ],
+          "from": "unknown",
+          "rationale": "The official FAQ identifies Wireshark as GPL version 2 open-source software; included third-party components retain their own applicable terms.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://www.wireshark.org/docs/relnotes/wireshark-5.0.1.html",
+            "https://www.wireshark.org/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream 5.0.1 release notes document recent bug and security fixes. This describes current upstream development and is not a directive to upgrade any system.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://www.wireshark.org/",
+            "https://www.wireshark.org/docs/wsug_html_chunked/ChIOOpenSection.html"
+          ],
+          "from": "unknown",
+          "rationale": "Saved capture files can be opened and analyzed offline. Live network capture, network name resolution and remote services cannot be assumed available without their relevant connections.",
+          "to": "partial"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://www.wireshark.org/",
+            "https://www.wireshark.org/download/docs/faq"
+          ],
+          "from": "unknown",
+          "rationale": "The project explicitly provides the packet analyzer without required application fees. Training, certification and third-party services are separate.",
+          "to": "free"
+        },
+        "privacy.telemetry": {
+          "evidence": [
+            "https://lists.wireshark.org/archives/wireshark-dev/202602/msg00023.html"
+          ],
+          "from": "unknown",
+          "rationale": "A Wireshark core developer states on the official developer mailing list that the application does not collect capture or telemetry data; the statement acknowledges version-check requests. This is not an independent traffic audit or a claim of zero network traffic.",
+          "to": "none-documented"
+        }
+      },
+      "id": "wireshark"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://zsh.sourceforge.io/"
+          ],
+          "from": null,
+          "rationale": "The Zsh project-maintained site identifies the shell and links its manual, release information and source distribution.",
+          "to": "https://zsh.sourceforge.io/"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://zsh.sourceforge.io/Doc/Release/Introduction.html"
+          ],
+          "from": "unknown",
+          "rationale": "The command interpreter runs interactive sessions and shell scripts without a separate Zsh vendor account. Operating-system and remote service accounts are distinct.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://zsh.sourceforge.io/Doc/Release/Introduction.html"
+          ],
+          "from": "unknown",
+          "rationale": "Local command editing, shell scripting and built-in functions do not require public Internet access; commands, completion definitions and plugins may independently use a network.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh/blob/master/LICENCE",
+            "https://zsh.sourceforge.io/FAQ/zshfaq01.html"
+          ],
+          "from": "unknown",
+          "rationale": "The source distribution has a permissive Berkeley-style license for core files; the upstream license notes that some non-core shell functions use GPL terms.",
+          "to": "open-source"
+        },
+        "privacy.maintenance": {
+          "evidence": [
+            "https://www.zsh.org/mla/announce/msg00135.html",
+            "https://zsh.sourceforge.io/Doc/Release/"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream announcement documents a stable maintenance release in May 2026 and the manual was updated in July 2026.",
+          "to": "active"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://zsh.sourceforge.io/Doc/Release/Introduction.html"
+          ],
+          "from": "unknown",
+          "rationale": "Core shell interpretation, local command editing, history and script execution work on the host without connectivity; externally dependent commands and plugins are not covered by this classification.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh/blob/master/LICENCE",
+            "https://zsh.sourceforge.io/Doc/Release/"
+          ],
+          "from": "unknown",
+          "rationale": "The source license expressly permits use without license or royalty fees, and the official manual describes Zsh as freely available.",
+          "to": "free"
+        }
+      },
+      "id": "zsh"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-autosuggestions"
+          ],
+          "from": null,
+          "rationale": "The upstream zsh-users repository identifies the shell autosuggestions plugin and supplies usage and configuration documentation.",
+          "to": "https://github.com/zsh-users/zsh-autosuggestions"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-autosuggestions",
+            "https://github.com/zsh-users/zsh-autosuggestions/blob/master/zsh-autosuggestions.zsh"
+          ],
+          "from": "unknown",
+          "rationale": "The installed plugin obtains command suggestions from the shell’s history and completion mechanisms rather than a vendor account.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-autosuggestions",
+            "https://github.com/zsh-users/zsh-autosuggestions/blob/master/zsh-autosuggestions.zsh"
+          ],
+          "from": "unknown",
+          "rationale": "The documented local history suggestion strategy can operate without Internet connectivity. Custom completion strategies may invoke independently network-dependent commands.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-autosuggestions",
+            "https://github.com/zsh-users/zsh-autosuggestions/blob/master/LICENSE"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream repository identifies an MIT license for the autosuggestions plugin.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-autosuggestions",
+            "https://github.com/zsh-users/zsh-autosuggestions/blob/master/zsh-autosuggestions.zsh"
+          ],
+          "from": "unknown",
+          "rationale": "The plugin’s core history-based autosuggestions can operate disconnected; remote or network-dependent completion methods and external shell plugins remain outside this claim.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-autosuggestions",
+            "https://github.com/zsh-users/zsh-autosuggestions/blob/master/LICENSE"
+          ],
+          "from": "unknown",
+          "rationale": "The public MIT-licensed plugin can be obtained and used without a mandatory application payment or subscription.",
+          "to": "free"
+        }
+      },
+      "id": "zsh-autosuggestions"
+    },
+    {
+      "changes": {
+        "official_url": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-syntax-highlighting"
+          ],
+          "from": null,
+          "rationale": "The upstream zsh-users repository identifies the syntax highlighting plugin for Zsh and links usage documentation.",
+          "to": "https://github.com/zsh-users/zsh-syntax-highlighting"
+        },
+        "privacy.account": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "The plugin hooks into the local Zsh line editor to color command-line text without requiring a vendor account.",
+          "to": "not-required"
+        },
+        "privacy.internet": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "The documented highlighting hook computes highlighting from the local command-line buffer and does not need the public Internet for its core function.",
+          "to": "not-required"
+        },
+        "privacy.license": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-syntax-highlighting",
+            "https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "The upstream repository identifies a BSD-3-Clause license for the plugin.",
+          "to": "open-source"
+        },
+        "privacy.offline": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/README.md"
+          ],
+          "from": "unknown",
+          "rationale": "Core highlighting of an interactive command-line buffer works disconnected with the plugin and shell installed; commands executed by the user and other plugins can have separate connectivity requirements.",
+          "to": "full"
+        },
+        "privacy.pricing": {
+          "evidence": [
+            "https://github.com/zsh-users/zsh-syntax-highlighting"
+          ],
+          "from": "unknown",
+          "rationale": "The public BSD-licensed plugin is provided as downloadable source without a required application fee or subscription.",
+          "to": "free"
+        }
+      },
+      "id": "zsh-syntax-highlighting"
+    }
+  ],
+  "profiles_sha256": "854d70c9b7ea975e27bd23df858beb6b50487fb99169b4c23ab6a4a588cef683",
+  "reviewed_on": "2026-12-27",
+  "schema_version": 1
+}

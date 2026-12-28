@@ -1,0 +1,58 @@
+{
+  "catalog_sha256": "eb8e1f39343daf0284e643258ed8875374188341b9920e1c199fbd5260577174",
+  "evidence_recorded": 91,
+  "interpretation": [
+    "All records are review candidates, not independently verified software.",
+    "URL and package mapping presence do not establish current availability or target compatibility.",
+    "Known metadata means a non-unknown catalog value with recorded evidence; not an independent guarantee.",
+    "Unknown is not a safety, privacy, licensing, price or functionality assurance.",
+    "Manual references may intentionally have no package mapping."
+  ],
+  "official_url": {
+    "missing": 181,
+    "present": 120
+  },
+  "package_mapping": {
+    "manual_reference": 241,
+    "present": 60
+  },
+  "privacy": {
+    "account": {
+      "known": 37,
+      "unknown": 264
+    },
+    "internet": {
+      "known": 34,
+      "unknown": 267
+    },
+    "license": {
+      "known": 80,
+      "unknown": 221
+    },
+    "maintenance": {
+      "known": 9,
+      "unknown": 292
+    },
+    "offline": {
+      "known": 31,
+      "unknown": 270
+    },
+    "pricing": {
+      "known": 58,
+      "unknown": 243
+    },
+    "self_hosting": {
+      "known": 5,
+      "unknown": 296
+    },
+    "telemetry": {
+      "known": 10,
+      "unknown": 291
+    }
+  },
+  "profiles": 9,
+  "profiles_sha256": "854d70c9b7ea975e27bd23df858beb6b50487fb99169b4c23ab6a4a588cef683",
+  "records": 301,
+  "release_version": "v1.1.0",
+  "stage": "release-snapshot"
+}
